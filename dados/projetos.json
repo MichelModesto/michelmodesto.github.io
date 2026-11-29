@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-27",
+  "gerado_em": "2026-11-28",
   "total": 34,
   "projetos": [
     {
@@ -87,10 +87,10 @@
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2024-12-02",
-        "ultimo_commit": "2026-11-27",
-        "commits": 955,
-        "linhas_adicionadas": 450366,
-        "linhas_removidas": 102908,
+        "ultimo_commit": "2026-11-28",
+        "commits": 956,
+        "linhas_adicionadas": 450575,
+        "linhas_removidas": 102987,
         "arquivos_tocados": 853
       },
       "destaque": "highlight",
@@ -1245,7 +1245,9 @@
       "plataforma": "tool/automation",
       "stack": [
         "Claude Code",
+        "CSS",
         "Cursor",
+        "GitHub Actions",
         "HTML",
         "JavaScript",
         "Markdown",
@@ -1260,11 +1262,11 @@
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-07-29",
-        "ultimo_commit": "2026-11-27",
-        "commits": 93,
-        "linhas_adicionadas": 62115,
-        "linhas_removidas": 3398,
-        "arquivos_tocados": 604
+        "ultimo_commit": "2026-11-28",
+        "commits": 107,
+        "linhas_adicionadas": 65076,
+        "linhas_removidas": 3443,
+        "arquivos_tocados": 632
       },
       "destaque": "showcase",
       "thumb": null,

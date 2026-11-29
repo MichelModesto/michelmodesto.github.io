@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-27",
+  "gerado_em": "2026-11-28",
   "total_projetos": 34,
   "categorias": {
     "linguagens": [
@@ -33,7 +33,7 @@
       },
       {
         "nome": "CSS",
-        "projetos": 20,
+        "projetos": 21,
         "ids": [
           "flexaseal-portal",
           "r4mi-portal",
@@ -48,6 +48,7 @@
           "tarso",
           "pathfinders",
           "opsprimer",
+          "biblioteca-agentes",
           "perfil-github",
           "pixel-architects",
           "devlinks",
@@ -763,12 +764,13 @@
       },
       {
         "nome": "GitHub Actions",
-        "projetos": 4,
+        "projetos": 5,
         "ids": [
           "planejador-viagens",
           "studoworldcup",
           "tarso",
-          "pathfinders"
+          "pathfinders",
+          "biblioteca-agentes"
         ]
       },
       {
