@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-29",
+  "gerado_em": "2026-11-30",
   "fonte": "git log --all --no-merges --numstat em repositórios locais (Dev/*) e clones dos repositórios do GitHub (MichelModesto, flexasealBR, r4mi-dev); commits deduplicados por SHA",
   "identidades": "8 e-mails/nomes do Michel (pessoal, Flexaseal, máquinas locais, noreply do GitHub, conta michelthedev)",
   "regras_limpeza": [
@@ -11,18 +11,18 @@
     "exclui dados gerados por script (pastas data/ ou dados/ com .json, games/geo/locais.json) e telas de referência de handoff"
   ],
   "total_bruto": {
-    "commits": 1805,
-    "linhas_adicionadas": 1827150,
-    "linhas_removidas": 7734792,
-    "arquivos_tocados": 53567,
-    "dias_ativos": 384
+    "commits": 1840,
+    "linhas_adicionadas": 1831289,
+    "linhas_removidas": 7735548,
+    "arquivos_tocados": 53592,
+    "dias_ativos": 385
   },
   "total_limpo": {
-    "commits": 1690,
-    "linhas_adicionadas": 773104,
-    "linhas_removidas": 143431,
-    "arquivos_tocados": 3641,
-    "dias_ativos": 379
+    "commits": 1719,
+    "linhas_adicionadas": 777240,
+    "linhas_removidas": 144184,
+    "arquivos_tocados": 3666,
+    "dias_ativos": 380
   },
   "usar": "total_limpo",
   "por_mes": [
@@ -178,9 +178,9 @@
     },
     {
       "mes": "2026-11",
-      "commits": 173,
-      "linhas_adicionadas": 102769,
-      "linhas_removidas": 22086
+      "commits": 202,
+      "linhas_adicionadas": 106905,
+      "linhas_removidas": 22839
     }
   ],
   "antes_de_2024_10": {
@@ -209,9 +209,9 @@
     },
     {
       "ano": "2026",
-      "commits": 1171,
-      "linhas_adicionadas": 637879,
-      "linhas_removidas": 116497
+      "commits": 1200,
+      "linhas_adicionadas": 642015,
+      "linhas_removidas": 117250
     }
   ],
   "por_projeto": [
@@ -219,19 +219,19 @@
       "id": "flexaseal-portal",
       "nome": "Portal Flexaseal",
       "tipo": "empresa",
-      "commits": 956,
-      "linhas_adicionadas": 450575,
-      "linhas_removidas": 102987,
-      "arquivos_tocados": 853
+      "commits": 967,
+      "linhas_adicionadas": 451994,
+      "linhas_removidas": 103610,
+      "arquivos_tocados": 862
     },
     {
       "id": "biblioteca-agentes",
       "nome": "Biblioteca de agentes e skills",
       "tipo": "pessoal",
-      "commits": 107,
-      "linhas_adicionadas": 65076,
-      "linhas_removidas": 3443,
-      "arquivos_tocados": 632
+      "commits": 125,
+      "linhas_adicionadas": 67793,
+      "linhas_removidas": 3573,
+      "arquivos_tocados": 648
     },
     {
       "id": "miniparke",
@@ -530,8 +530,8 @@
     },
     "empresa": {
       "projetos": 7,
-      "commits": 1189,
-      "linhas_adicionadas": 551789
+      "commits": 1200,
+      "linhas_adicionadas": 553208
     },
     "estudo": {
       "projetos": 7,
@@ -540,8 +540,8 @@
     },
     "pessoal": {
       "projetos": 16,
-      "commits": 346,
-      "linhas_adicionadas": 160483
+      "commits": 364,
+      "linhas_adicionadas": 163200
     }
   },
   "maior_commit": {
@@ -555,27 +555,27 @@
   "linguagens_por_linhas_adicionadas": [
     {
       "linguagem": "JavaScript",
-      "linhas": 396624,
-      "pct": 51.3
+      "linhas": 397121,
+      "pct": 51.1
     },
     {
       "linguagem": "TypeScript (TSX)",
       "linhas": 85649,
-      "pct": 11.1
+      "pct": 11.0
     },
     {
       "linguagem": "EJS",
-      "linhas": 75308,
-      "pct": 9.7
+      "linhas": 75850,
+      "pct": 9.8
     },
     {
       "linguagem": "Markdown",
-      "linhas": 70294,
-      "pct": 9.1
+      "linhas": 71120,
+      "pct": 9.2
     },
     {
       "linguagem": "CSS",
-      "linhas": 38076,
+      "linhas": 38378,
       "pct": 4.9
     },
     {
@@ -585,17 +585,17 @@
     },
     {
       "linguagem": "JSON",
-      "linhas": 23605,
+      "linhas": 24001,
       "pct": 3.1
     },
     {
       "linguagem": "Python",
-      "linhas": 20526,
-      "pct": 2.7
+      "linhas": 21981,
+      "pct": 2.8
     },
     {
       "linguagem": "HTML",
-      "linhas": 12861,
+      "linhas": 12887,
       "pct": 1.7
     },
     {
@@ -605,7 +605,7 @@
     },
     {
       "linguagem": "Outros",
-      "linhas": 2477,
+      "linhas": 2480,
       "pct": 0.3
     },
     {
@@ -625,7 +625,7 @@
     },
     {
       "linguagem": "Shell",
-      "linhas": 802,
+      "linhas": 877,
       "pct": 0.1
     },
     {
@@ -635,7 +635,7 @@
     },
     {
       "linguagem": "Texto",
-      "linhas": 512,
+      "linhas": 523,
       "pct": 0.1
     },
     {
@@ -650,7 +650,7 @@
     },
     {
       "linguagem": "YAML",
-      "linhas": 332,
+      "linhas": 335,
       "pct": 0.0
     },
     {
