@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-30",
+  "gerado_em": "2026-12-01",
   "total": 34,
   "projetos": [
     {
@@ -87,11 +87,11 @@
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2024-12-02",
-        "ultimo_commit": "2026-11-30",
-        "commits": 967,
-        "linhas_adicionadas": 451994,
-        "linhas_removidas": 103610,
-        "arquivos_tocados": 862
+        "ultimo_commit": "2026-12-01",
+        "commits": 969,
+        "linhas_adicionadas": 469216,
+        "linhas_removidas": 103697,
+        "arquivos_tocados": 870
       },
       "destaque": "highlight",
       "thumb": null,
