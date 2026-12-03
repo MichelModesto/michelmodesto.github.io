@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-01",
+  "gerado_em": "2026-12-03",
   "total_projetos": 34,
   "categorias": {
     "linguagens": [
@@ -165,6 +165,22 @@
         ]
       },
       {
+        "nome": "Lucide",
+        "projetos": 10,
+        "ids": [
+          "flexaseal-portal",
+          "app-r4mi",
+          "flexaseal-app",
+          "planejador-viagens",
+          "studoworldcup",
+          "miniparke",
+          "projetoh",
+          "nickyfotografa",
+          "pathfinders",
+          "pixel-architects"
+        ]
+      },
+      {
         "nome": "Tailwind CSS",
         "projetos": 10,
         "ids": [
@@ -176,21 +192,6 @@
           "projetoh",
           "nickyfotografa",
           "splend-closet",
-          "pathfinders",
-          "pixel-architects"
-        ]
-      },
-      {
-        "nome": "Lucide",
-        "projetos": 9,
-        "ids": [
-          "flexaseal-portal",
-          "app-r4mi",
-          "flexaseal-app",
-          "planejador-viagens",
-          "studoworldcup",
-          "miniparke",
-          "nickyfotografa",
           "pathfinders",
           "pixel-architects"
         ]
