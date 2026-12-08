@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-07",
+  "gerado_em": "2026-12-08",
   "fonte": "git log --all --no-merges --numstat em repositórios locais (Dev/*) e clones dos repositórios do GitHub (MichelModesto, flexasealBR, r4mi-dev); commits deduplicados por SHA",
   "identidades": "8 e-mails/nomes do Michel (pessoal, Flexaseal, máquinas locais, noreply do GitHub, conta michelthedev)",
   "regras_limpeza": [
@@ -11,18 +11,18 @@
     "exclui dados gerados por script (pastas data/ ou dados/ com .json, games/geo/locais.json) e telas de referência de handoff"
   ],
   "total_bruto": {
-    "commits": 1860,
-    "linhas_adicionadas": 1854358,
-    "linhas_removidas": 7737979,
-    "arquivos_tocados": 53620,
-    "dias_ativos": 390
+    "commits": 1864,
+    "linhas_adicionadas": 1856366,
+    "linhas_removidas": 7738066,
+    "arquivos_tocados": 53627,
+    "dias_ativos": 391
   },
   "total_limpo": {
-    "commits": 1739,
-    "linhas_adicionadas": 799930,
-    "linhas_removidas": 146615,
-    "arquivos_tocados": 3694,
-    "dias_ativos": 385
+    "commits": 1743,
+    "linhas_adicionadas": 801938,
+    "linhas_removidas": 146702,
+    "arquivos_tocados": 3701,
+    "dias_ativos": 386
   },
   "usar": "total_limpo",
   "por_mes": [
@@ -184,9 +184,9 @@
     },
     {
       "mes": "2026-12",
-      "commits": 20,
-      "linhas_adicionadas": 22690,
-      "linhas_removidas": 2431
+      "commits": 24,
+      "linhas_adicionadas": 24698,
+      "linhas_removidas": 2518
     }
   ],
   "antes_de_2024_10": {
@@ -215,9 +215,9 @@
     },
     {
       "ano": "2026",
-      "commits": 1220,
-      "linhas_adicionadas": 664705,
-      "linhas_removidas": 119681
+      "commits": 1224,
+      "linhas_adicionadas": 666713,
+      "linhas_removidas": 119768
     }
   ],
   "por_projeto": [
@@ -225,10 +225,10 @@
       "id": "flexaseal-portal",
       "nome": "Portal Flexaseal",
       "tipo": "empresa",
-      "commits": 974,
-      "linhas_adicionadas": 469380,
-      "linhas_removidas": 103737,
-      "arquivos_tocados": 870
+      "commits": 977,
+      "linhas_adicionadas": 471386,
+      "linhas_removidas": 103823,
+      "arquivos_tocados": 877
     },
     {
       "id": "biblioteca-agentes",
@@ -315,9 +315,9 @@
       "id": "projetoh",
       "nome": "Projeto H",
       "tipo": "cliente",
-      "commits": 26,
-      "linhas_adicionadas": 20939,
-      "linhas_removidas": 5938,
+      "commits": 27,
+      "linhas_adicionadas": 20941,
+      "linhas_removidas": 5939,
       "arquivos_tocados": 154
     },
     {
@@ -531,13 +531,13 @@
   "por_tipo": {
     "cliente": {
       "projetos": 4,
-      "commits": 136,
-      "linhas_adicionadas": 58430
+      "commits": 137,
+      "linhas_adicionadas": 58432
     },
     "empresa": {
       "projetos": 7,
-      "commits": 1207,
-      "linhas_adicionadas": 570594
+      "commits": 1210,
+      "linhas_adicionadas": 572600
     },
     "estudo": {
       "projetos": 7,
@@ -561,22 +561,22 @@
   "linguagens_por_linhas_adicionadas": [
     {
       "linguagem": "JavaScript",
-      "linhas": 410368,
+      "linhas": 411643,
       "pct": 51.3
     },
     {
       "linguagem": "TypeScript (TSX)",
       "linhas": 89395,
-      "pct": 11.2
+      "pct": 11.1
     },
     {
       "linguagem": "EJS",
-      "linhas": 77837,
+      "linhas": 78106,
       "pct": 9.7
     },
     {
       "linguagem": "Markdown",
-      "linhas": 71141,
+      "linhas": 71143,
       "pct": 8.9
     },
     {
@@ -591,7 +591,7 @@
     },
     {
       "linguagem": "JSON",
-      "linhas": 26247,
+      "linhas": 26709,
       "pct": 3.3
     },
     {
