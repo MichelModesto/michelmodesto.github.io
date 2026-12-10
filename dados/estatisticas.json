@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-09",
+  "gerado_em": "2026-12-10",
   "fonte": "git log --all --no-merges --numstat em repositórios locais (Dev/*) e clones dos repositórios do GitHub (MichelModesto, flexasealBR, r4mi-dev); commits deduplicados por SHA",
   "identidades": "8 e-mails/nomes do Michel (pessoal, Flexaseal, máquinas locais, noreply do GitHub, conta michelthedev)",
   "regras_limpeza": [
@@ -11,11 +11,11 @@
     "exclui dados gerados por script (pastas data/ ou dados/ com .json, games/geo/locais.json) e telas de referência de handoff"
   ],
   "total_bruto": {
-    "commits": 1866,
-    "linhas_adicionadas": 1856528,
-    "linhas_removidas": 7738123,
+    "commits": 1867,
+    "linhas_adicionadas": 1856529,
+    "linhas_removidas": 7738124,
     "arquivos_tocados": 53627,
-    "dias_ativos": 392
+    "dias_ativos": 393
   },
   "total_limpo": {
     "commits": 1745,
