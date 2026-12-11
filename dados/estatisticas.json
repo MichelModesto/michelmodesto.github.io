@@ -11,18 +11,18 @@
     "exclui dados gerados por script (pastas data/ ou dados/ com .json, games/geo/locais.json) e telas de referência de handoff"
   ],
   "total_bruto": {
-    "commits": 1867,
-    "linhas_adicionadas": 1856529,
-    "linhas_removidas": 7738124,
-    "arquivos_tocados": 53627,
-    "dias_ativos": 393
+    "commits": 1880,
+    "linhas_adicionadas": 1857824,
+    "linhas_removidas": 7738542,
+    "arquivos_tocados": 53634,
+    "dias_ativos": 394
   },
   "total_limpo": {
-    "commits": 1745,
-    "linhas_adicionadas": 802100,
-    "linhas_removidas": 146759,
-    "arquivos_tocados": 3701,
-    "dias_ativos": 387
+    "commits": 1750,
+    "linhas_adicionadas": 803385,
+    "linhas_removidas": 147170,
+    "arquivos_tocados": 3706,
+    "dias_ativos": 388
   },
   "usar": "total_limpo",
   "por_mes": [
@@ -184,9 +184,9 @@
     },
     {
       "mes": "2026-12",
-      "commits": 26,
-      "linhas_adicionadas": 24860,
-      "linhas_removidas": 2575
+      "commits": 31,
+      "linhas_adicionadas": 26145,
+      "linhas_removidas": 2986
     }
   ],
   "antes_de_2024_10": {
@@ -215,9 +215,9 @@
     },
     {
       "ano": "2026",
-      "commits": 1226,
-      "linhas_adicionadas": 666875,
-      "linhas_removidas": 119825
+      "commits": 1231,
+      "linhas_adicionadas": 668160,
+      "linhas_removidas": 120236
     }
   ],
   "por_projeto": [
@@ -225,10 +225,10 @@
       "id": "flexaseal-portal",
       "nome": "Portal Flexaseal",
       "tipo": "empresa",
-      "commits": 978,
-      "linhas_adicionadas": 471547,
-      "linhas_removidas": 103874,
-      "arquivos_tocados": 877
+      "commits": 983,
+      "linhas_adicionadas": 472832,
+      "linhas_removidas": 104285,
+      "arquivos_tocados": 882
     },
     {
       "id": "biblioteca-agentes",
@@ -536,8 +536,8 @@
     },
     "empresa": {
       "projetos": 7,
-      "commits": 1211,
-      "linhas_adicionadas": 572761
+      "commits": 1216,
+      "linhas_adicionadas": 574046
     },
     "estudo": {
       "projetos": 7,
@@ -561,8 +561,8 @@
   "linguagens_por_linhas_adicionadas": [
     {
       "linguagem": "JavaScript",
-      "linhas": 411788,
-      "pct": 51.3
+      "linhas": 412668,
+      "pct": 51.4
     },
     {
       "linguagem": "TypeScript (TSX)",
@@ -571,7 +571,7 @@
     },
     {
       "linguagem": "EJS",
-      "linhas": 78120,
+      "linhas": 78234,
       "pct": 9.7
     },
     {
@@ -581,7 +581,7 @@
     },
     {
       "linguagem": "CSS",
-      "linhas": 38422,
+      "linhas": 38583,
       "pct": 4.8
     },
     {
@@ -591,7 +591,7 @@
     },
     {
       "linguagem": "JSON",
-      "linhas": 26709,
+      "linhas": 26820,
       "pct": 3.3
     },
     {
@@ -606,12 +606,12 @@
     },
     {
       "linguagem": "SQL",
-      "linhas": 3513,
+      "linhas": 3530,
       "pct": 0.4
     },
     {
       "linguagem": "Outros",
-      "linhas": 2481,
+      "linhas": 2483,
       "pct": 0.3
     },
     {
