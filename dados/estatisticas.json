@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-10",
+  "gerado_em": "2026-12-11",
   "fonte": "git log --all --no-merges --numstat em repositórios locais (Dev/*) e clones dos repositórios do GitHub (MichelModesto, flexasealBR, r4mi-dev); commits deduplicados por SHA",
   "identidades": "8 e-mails/nomes do Michel (pessoal, Flexaseal, máquinas locais, noreply do GitHub, conta michelthedev)",
   "regras_limpeza": [
@@ -11,18 +11,18 @@
     "exclui dados gerados por script (pastas data/ ou dados/ com .json, games/geo/locais.json) e telas de referência de handoff"
   ],
   "total_bruto": {
-    "commits": 1880,
-    "linhas_adicionadas": 1857824,
-    "linhas_removidas": 7738542,
+    "commits": 1881,
+    "linhas_adicionadas": 1856335,
+    "linhas_removidas": 7738601,
     "arquivos_tocados": 53634,
-    "dias_ativos": 394
+    "dias_ativos": 395
   },
   "total_limpo": {
-    "commits": 1750,
-    "linhas_adicionadas": 803385,
-    "linhas_removidas": 147170,
+    "commits": 1751,
+    "linhas_adicionadas": 801896,
+    "linhas_removidas": 147229,
     "arquivos_tocados": 3706,
-    "dias_ativos": 388
+    "dias_ativos": 389
   },
   "usar": "total_limpo",
   "por_mes": [
@@ -172,9 +172,9 @@
     },
     {
       "mes": "2026-10",
-      "commits": 141,
-      "linhas_adicionadas": 82837,
-      "linhas_removidas": 12779
+      "commits": 140,
+      "linhas_adicionadas": 81054,
+      "linhas_removidas": 12778
     },
     {
       "mes": "2026-11",
@@ -184,9 +184,9 @@
     },
     {
       "mes": "2026-12",
-      "commits": 31,
-      "linhas_adicionadas": 26145,
-      "linhas_removidas": 2986
+      "commits": 33,
+      "linhas_adicionadas": 26439,
+      "linhas_removidas": 3046
     }
   ],
   "antes_de_2024_10": {
@@ -215,9 +215,9 @@
     },
     {
       "ano": "2026",
-      "commits": 1231,
-      "linhas_adicionadas": 668160,
-      "linhas_removidas": 120236
+      "commits": 1232,
+      "linhas_adicionadas": 666671,
+      "linhas_removidas": 120295
     }
   ],
   "por_projeto": [
@@ -225,9 +225,9 @@
       "id": "flexaseal-portal",
       "nome": "Portal Flexaseal",
       "tipo": "empresa",
-      "commits": 983,
-      "linhas_adicionadas": 472832,
-      "linhas_removidas": 104285,
+      "commits": 984,
+      "linhas_adicionadas": 471343,
+      "linhas_removidas": 104344,
       "arquivos_tocados": 882
     },
     {
@@ -536,8 +536,8 @@
     },
     "empresa": {
       "projetos": 7,
-      "commits": 1216,
-      "linhas_adicionadas": 574046
+      "commits": 1217,
+      "linhas_adicionadas": 572557
     },
     "estudo": {
       "projetos": 7,
@@ -561,8 +561,8 @@
   "linguagens_por_linhas_adicionadas": [
     {
       "linguagem": "JavaScript",
-      "linhas": 412668,
-      "pct": 51.4
+      "linhas": 411586,
+      "pct": 51.3
     },
     {
       "linguagem": "TypeScript (TSX)",
@@ -571,7 +571,7 @@
     },
     {
       "linguagem": "EJS",
-      "linhas": 78234,
+      "linhas": 77753,
       "pct": 9.7
     },
     {
@@ -581,7 +581,7 @@
     },
     {
       "linguagem": "CSS",
-      "linhas": 38583,
+      "linhas": 38631,
       "pct": 4.8
     },
     {
@@ -591,7 +591,7 @@
     },
     {
       "linguagem": "JSON",
-      "linhas": 26820,
+      "linhas": 26846,
       "pct": 3.3
     },
     {
