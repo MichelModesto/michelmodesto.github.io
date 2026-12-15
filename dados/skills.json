@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-11",
+  "gerado_em": "2026-12-15",
   "total_projetos": 34,
   "categorias": {
     "linguagens": [
       {
         "nome": "JavaScript",
-        "projetos": 22,
+        "projetos": 23,
         "ids": [
           "flexaseal-portal",
           "r4mi-portal",
@@ -16,6 +16,7 @@
           "planejador-viagens",
           "geoalmoco",
           "studoworldcup",
+          "afiliados-auto",
           "miniparke",
           "projetoh",
           "tarso",
@@ -100,9 +101,10 @@
       },
       {
         "nome": "Python",
-        "projetos": 6,
+        "projetos": 7,
         "ids": [
           "flexaseal-portal",
+          "afiliados-auto",
           "analista-cambio",
           "biblioteca-agentes",
           "instagram-daniela",

@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-11",
+  "gerado_em": "2026-12-15",
   "total": 34,
   "projetos": [
     {
@@ -87,11 +87,11 @@
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2024-12-02",
-        "ultimo_commit": "2026-12-11",
-        "commits": 984,
-        "linhas_adicionadas": 471343,
-        "linhas_removidas": 104344,
-        "arquivos_tocados": 882
+        "ultimo_commit": "2026-12-14",
+        "commits": 985,
+        "linhas_adicionadas": 473416,
+        "linhas_removidas": 105432,
+        "arquivos_tocados": 884
       },
       "destaque": "highlight",
       "thumb": null,
@@ -742,9 +742,11 @@
       "stack": [
         "Claude API (Anthropic)",
         "grammY (Telegram)",
+        "JavaScript",
         "Neon Postgres",
         "Next.js",
         "PostgreSQL",
+        "Python",
         "React",
         "SQL",
         "TypeScript",
@@ -764,11 +766,11 @@
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-05-14",
-        "ultimo_commit": "2026-07-30",
-        "commits": 46,
-        "linhas_adicionadas": 5169,
-        "linhas_removidas": 963,
-        "arquivos_tocados": 53
+        "ultimo_commit": "2026-12-14",
+        "commits": 135,
+        "linhas_adicionadas": 17110,
+        "linhas_removidas": 5565,
+        "arquivos_tocados": 106
       },
       "destaque": "highlight",
       "thumb": null,
@@ -1395,10 +1397,10 @@
       "repo_publico": true,
       "git": {
         "primeiro_commit": "2024-10-25",
-        "ultimo_commit": "2026-11-16",
-        "commits": 19,
-        "linhas_adicionadas": 2430,
-        "linhas_removidas": 176,
+        "ultimo_commit": "2026-12-14",
+        "commits": 20,
+        "linhas_adicionadas": 2431,
+        "linhas_removidas": 177,
         "arquivos_tocados": 26
       },
       "destaque": "archive",
