@@ -1,17 +1,22 @@
 {
-  "gerado_em": "2026-12-16",
-  "total_projetos": 34,
+  "gerado_em": "2026-12-17",
+  "total_projetos": 38,
   "categorias": {
     "linguagens": [
       {
         "nome": "JavaScript",
-        "projetos": 23,
+        "projetos": 28,
         "ids": [
           "flexaseal-portal",
           "r4mi-portal",
           "api-flexaseal",
+          "flexaseal-app",
           "rh-flexaseal",
           "site-flexaseal",
+          "planejador-elencos",
+          "guia-planejaviagem",
+          "homework-michel",
+          "bolao-mega-virada",
           "michel-code-house",
           "planejador-viagens",
           "geoalmoco",
@@ -34,12 +39,15 @@
       },
       {
         "nome": "CSS",
-        "projetos": 21,
+        "projetos": 24,
         "ids": [
           "flexaseal-portal",
           "r4mi-portal",
           "rh-flexaseal",
           "site-flexaseal",
+          "planejador-elencos",
+          "guia-planejaviagem",
+          "bolao-mega-virada",
           "geoalmoco",
           "studoworldcup",
           "miniparke",
@@ -55,6 +63,28 @@
           "devlinks",
           "rede-social",
           "react-ts",
+          "calculadora",
+          "chat-responsivo"
+        ]
+      },
+      {
+        "nome": "HTML",
+        "projetos": 16,
+        "ids": [
+          "flexaseal-portal",
+          "app-r4mi",
+          "flexaseal-app",
+          "rh-flexaseal",
+          "planejador-elencos",
+          "homework-michel",
+          "bolao-mega-virada",
+          "geoalmoco",
+          "tarso",
+          "cotacoesmoedas",
+          "biblioteca-agentes",
+          "perfil-github",
+          "pixel-architects",
+          "devlinks",
           "calculadora",
           "chat-responsivo"
         ]
@@ -81,29 +111,11 @@
         ]
       },
       {
-        "nome": "HTML",
-        "projetos": 13,
-        "ids": [
-          "flexaseal-portal",
-          "app-r4mi",
-          "flexaseal-app",
-          "rh-flexaseal",
-          "geoalmoco",
-          "tarso",
-          "cotacoesmoedas",
-          "biblioteca-agentes",
-          "perfil-github",
-          "pixel-architects",
-          "devlinks",
-          "calculadora",
-          "chat-responsivo"
-        ]
-      },
-      {
         "nome": "Python",
-        "projetos": 7,
+        "projetos": 8,
         "ids": [
           "flexaseal-portal",
+          "planejador-elencos",
           "afiliados-auto",
           "analista-cambio",
           "biblioteca-agentes",
@@ -141,6 +153,13 @@
         "ids": [
           "cotacoesmoedas",
           "perfil-github"
+        ]
+      },
+      {
+        "nome": "C#",
+        "projetos": 1,
+        "ids": [
+          "flexaseal-mascote"
         ]
       }
     ],
@@ -227,6 +246,14 @@
           "app-r4mi",
           "miniparke",
           "pixel-architects"
+        ]
+      },
+      {
+        "nome": "Astro",
+        "projetos": 2,
+        "ids": [
+          "guia-planejaviagem",
+          "opsprimer"
         ]
       },
       {
@@ -323,13 +350,6 @@
         "ids": [
           "planejador-viagens",
           "pixel-architects"
-        ]
-      },
-      {
-        "nome": "Astro",
-        "projetos": 1,
-        "ids": [
-          "opsprimer"
         ]
       },
       {
@@ -592,6 +612,13 @@
         ]
       },
       {
+        "nome": ".NET Framework",
+        "projetos": 1,
+        "ids": [
+          "flexaseal-mascote"
+        ]
+      },
+      {
         "nome": "Better Auth",
         "projetos": 1,
         "ids": [
@@ -715,6 +742,14 @@
         ]
       },
       {
+        "nome": "Cloudflare D1",
+        "projetos": 2,
+        "ids": [
+          "bolao-mega-virada",
+          "tarso"
+        ]
+      },
+      {
         "nome": "PostgreSQL",
         "projetos": 2,
         "ids": [
@@ -731,10 +766,10 @@
         ]
       },
       {
-        "nome": "Cloudflare D1",
+        "nome": "Cloudflare KV",
         "projetos": 1,
         "ids": [
-          "tarso"
+          "homework-michel"
         ]
       },
       {
@@ -777,6 +812,15 @@
         ]
       },
       {
+        "nome": "Cloudflare Pages Functions",
+        "projetos": 3,
+        "ids": [
+          "homework-michel",
+          "bolao-mega-virada",
+          "tarso"
+        ]
+      },
+      {
         "nome": "GitHub Pages",
         "projetos": 3,
         "ids": [
@@ -802,10 +846,17 @@
         ]
       },
       {
-        "nome": "Cloudflare Pages Functions",
+        "nome": "Cloudflare Pages",
         "projetos": 1,
         "ids": [
-          "tarso"
+          "guia-planejaviagem"
+        ]
+      },
+      {
+        "nome": "Cloudflare Workers",
+        "projetos": 1,
+        "ids": [
+          "planejador-elencos"
         ]
       },
       {
@@ -1155,6 +1206,13 @@
         "projetos": 1,
         "ids": [
           "projetoh"
+        ]
+      },
+      {
+        "nome": "Windows Forms",
+        "projetos": 1,
+        "ids": [
+          "flexaseal-mascote"
         ]
       }
     ]

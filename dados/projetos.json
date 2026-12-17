@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-16",
-  "total": 34,
+  "gerado_em": "2026-12-17",
+  "total": 38,
   "projetos": [
     {
       "id": "flexaseal-portal",
@@ -69,11 +69,6 @@
           "tipo": "principal",
           "url": "https://portal.flexaseal.com.br",
           "rotulo": "portal (login)"
-        },
-        {
-          "tipo": "site",
-          "url": "https://www.flexaseal.com.br",
-          "rotulo": "site institucional do grupo (redireciona para flexaseal.com)"
         }
       ],
       "url_principal": "https://portal.flexaseal.com.br",
@@ -87,10 +82,10 @@
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2024-12-02",
-        "ultimo_commit": "2026-12-15",
-        "commits": 988,
-        "linhas_adicionadas": 474008,
-        "linhas_removidas": 105613,
+        "ultimo_commit": "2026-12-16",
+        "commits": 989,
+        "linhas_adicionadas": 474045,
+        "linhas_removidas": 105652,
         "arquivos_tocados": 884
       },
       "destaque": "highlight",
@@ -208,14 +203,8 @@
       ],
       "tipo": "empresa",
       "confidencial": true,
-      "urls": [
-        {
-          "tipo": "api",
-          "url": "https://api.flexaseal.com.br",
-          "rotulo": "domínio da API"
-        }
-      ],
-      "url_principal": "https://api.flexaseal.com.br",
+      "urls": [],
+      "url_principal": null,
       "repos": [
         {
           "nome": "flexasealBR/api-flexaseal",
@@ -226,11 +215,11 @@
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-01-07",
-        "ultimo_commit": "2026-11-03",
-        "commits": 37,
-        "linhas_adicionadas": 10240,
-        "linhas_removidas": 750,
-        "arquivos_tocados": 73
+        "ultimo_commit": "2026-12-16",
+        "commits": 41,
+        "linhas_adicionadas": 10693,
+        "linhas_removidas": 799,
+        "arquivos_tocados": 76
       },
       "destaque": "showcase",
       "thumb": null,
@@ -292,11 +281,11 @@
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2025-11-25",
-        "ultimo_commit": "2026-02-23",
-        "commits": 80,
-        "linhas_adicionadas": 6396,
-        "linhas_removidas": 2997,
-        "arquivos_tocados": 89
+        "ultimo_commit": "2026-12-16",
+        "commits": 83,
+        "linhas_adicionadas": 6554,
+        "linhas_removidas": 3011,
+        "arquivos_tocados": 91
       },
       "destaque": "showcase",
       "thumb": null,
@@ -321,6 +310,7 @@
         "Expo Notifications",
         "Expo Router",
         "HTML",
+        "JavaScript",
         "Lucide",
         "React",
         "React Native",
@@ -349,11 +339,11 @@
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-06-18",
-        "ultimo_commit": "2026-09-28",
-        "commits": 13,
-        "linhas_adicionadas": 29724,
-        "linhas_removidas": 4893,
-        "arquivos_tocados": 183
+        "ultimo_commit": "2026-12-16",
+        "commits": 31,
+        "linhas_adicionadas": 31180,
+        "linhas_removidas": 5373,
+        "arquivos_tocados": 195
       },
       "destaque": "showcase",
       "thumb": null,
@@ -476,6 +466,206 @@
       "thumb_mobile": null,
       "thumbs_extra": [],
       "thumb_hint": "Hero institucional com selo mecânico em corte e fundo industrial"
+    },
+    {
+      "id": "flexaseal-mascote",
+      "nome": "Mascote Flexaseal",
+      "resumo": {
+        "pt": "App de Windows com um mascote no topo da tela: a pessoa solta um arquivo nele e recebe o PDF. Também faz OCR e busca de arquivos, tudo num único .exe.",
+        "en": "Windows app with a mascot at the top of the screen: drop a file on it and get a PDF back. It also does OCR and file search, all in a single .exe.",
+        "es": "App de Windows con una mascota en la parte superior de la pantalla: sueltas un archivo y recibes el PDF. También hace OCR y búsqueda de archivos, todo en un único .exe."
+      },
+      "plataforma": "desktop",
+      "stack": [
+        ".NET Framework",
+        "C#",
+        "Windows Forms"
+      ],
+      "tipo": "empresa",
+      "confidencial": true,
+      "urls": [],
+      "url_principal": null,
+      "repos": [],
+      "repo_publico": false,
+      "git": {
+        "primeiro_commit": null,
+        "ultimo_commit": null,
+        "commits": 0,
+        "linhas_adicionadas": 0,
+        "linhas_removidas": 0,
+        "arquivos_tocados": 0
+      },
+      "destaque": "showcase",
+      "thumb": null,
+      "thumb_mobile": null,
+      "thumbs_extra": [],
+      "thumb_hint": "Janela de Windows com mascote no topo e arquivo virando PDF"
+    },
+    {
+      "id": "planejador-elencos",
+      "nome": "Planejador de Elencos",
+      "resumo": {
+        "pt": "Simulador de elenco para clubes das Séries A e B do Brasileirão: escalação, contratações e saídas, com exportação em imagem e link para compartilhar.",
+        "en": "Squad planner for clubs in Brazil's top two football divisions: line-ups, signings and departures, with image export and a shareable link.",
+        "es": "Planificador de plantillas para clubes de las Series A y B de Brasil: alineación, fichajes y salidas, con exportación en imagen y enlace para compartir."
+      },
+      "plataforma": "web",
+      "stack": [
+        "Cloudflare Workers",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "tipo": "pessoal",
+      "confidencial": false,
+      "urls": [
+        {
+          "tipo": "principal",
+          "url": "https://planejador-de-elencos.michel-mx10.workers.dev",
+          "rotulo": "site"
+        }
+      ],
+      "url_principal": "https://planejador-de-elencos.michel-mx10.workers.dev",
+      "repos": [],
+      "repo_publico": false,
+      "git": {
+        "primeiro_commit": null,
+        "ultimo_commit": null,
+        "commits": 0,
+        "linhas_adicionadas": 0,
+        "linhas_removidas": 0,
+        "arquivos_tocados": 0
+      },
+      "destaque": "showcase",
+      "thumb": "thumbs/planejador-elencos.jpg",
+      "thumb_mobile": null,
+      "thumbs_extra": [],
+      "thumb_hint": null
+    },
+    {
+      "id": "guia-planejaviagem",
+      "nome": "Guia planejaviagem",
+      "resumo": {
+        "pt": "Guia de eSIM e seguro viagem para a Europa em que todo dado tem fonte e data; o build falha se uma informação estiver sem fonte ou vencida.",
+        "en": "Guide to eSIMs and travel insurance for Europe where every fact carries a source and a date; the build fails if one is missing or out of date.",
+        "es": "Guía de eSIM y seguro de viaje para Europa en la que cada dato tiene fuente y fecha; el build falla si falta la fuente o el dato está vencido."
+      },
+      "plataforma": "web",
+      "stack": [
+        "Astro",
+        "Cloudflare Pages",
+        "CSS",
+        "JavaScript"
+      ],
+      "tipo": "pessoal",
+      "confidencial": false,
+      "urls": [
+        {
+          "tipo": "principal",
+          "url": "https://guia.planejaviagem.com.br",
+          "rotulo": "domínio próprio"
+        }
+      ],
+      "url_principal": "https://guia.planejaviagem.com.br",
+      "repos": [],
+      "repo_publico": false,
+      "git": {
+        "primeiro_commit": null,
+        "ultimo_commit": null,
+        "commits": 0,
+        "linhas_adicionadas": 0,
+        "linhas_removidas": 0,
+        "arquivos_tocados": 0
+      },
+      "destaque": "showcase",
+      "thumb": "thumbs/guia-planejaviagem.jpg",
+      "thumb_mobile": null,
+      "thumbs_extra": [],
+      "thumb_hint": null
+    },
+    {
+      "id": "homework-michel",
+      "nome": "Homework (lições de inglês)",
+      "resumo": {
+        "pt": "Site das minhas lições de inglês: respondo os exercícios e a professora corrige na mesma página, com nota, comentário e versão em PDF.",
+        "en": "Site for my English homework: I answer the exercises and my teacher corrects them on the same page, with grades, comments and a PDF version.",
+        "es": "Sitio de mis tareas de inglés: respondo los ejercicios y la profesora los corrige en la misma página, con nota, comentarios y versión en PDF."
+      },
+      "plataforma": "web",
+      "stack": [
+        "Cloudflare KV",
+        "Cloudflare Pages Functions",
+        "HTML",
+        "JavaScript"
+      ],
+      "tipo": "pessoal",
+      "confidencial": false,
+      "urls": [],
+      "url_principal": null,
+      "repos": [
+        {
+          "nome": "MichelModesto/aulasdeingles",
+          "publico": false,
+          "url": null
+        }
+      ],
+      "repo_publico": false,
+      "git": {
+        "primeiro_commit": "2026-11-09",
+        "ultimo_commit": "2026-11-09",
+        "commits": 2,
+        "linhas_adicionadas": 1505,
+        "linhas_removidas": 326,
+        "arquivos_tocados": 29
+      },
+      "destaque": "archive",
+      "thumb": null,
+      "thumb_mobile": null,
+      "thumbs_extra": [],
+      "thumb_hint": "Folha de exercícios com correção ao lado"
+    },
+    {
+      "id": "bolao-mega-virada",
+      "nome": "Bolão de fim de ano",
+      "resumo": {
+        "pt": "Site privado para organizar o bolão de loteria de um grupo de amigos, com escolha dos números e painel de administração.",
+        "en": "Private site that runs a lottery pool for a group of friends, with number picking and an admin panel.",
+        "es": "Sitio privado para organizar la quiniela de lotería de un grupo de amigos, con elección de números y panel de administración."
+      },
+      "plataforma": "web",
+      "stack": [
+        "Cloudflare D1",
+        "Cloudflare Pages Functions",
+        "CSS",
+        "HTML",
+        "JavaScript"
+      ],
+      "tipo": "pessoal",
+      "confidencial": false,
+      "urls": [],
+      "url_principal": null,
+      "repos": [
+        {
+          "nome": "MichelModesto/bolaomegaflex",
+          "publico": false,
+          "url": null
+        }
+      ],
+      "repo_publico": false,
+      "git": {
+        "primeiro_commit": "2026-12-13",
+        "ultimo_commit": "2026-12-13",
+        "commits": 2,
+        "linhas_adicionadas": 678,
+        "linhas_removidas": 1,
+        "arquivos_tocados": 8
+      },
+      "destaque": "archive",
+      "thumb": null,
+      "thumb_mobile": null,
+      "thumbs_extra": [],
+      "thumb_hint": "Bolas numeradas e cartela"
     },
     {
       "id": "michel-code-house",
@@ -754,8 +944,14 @@
       ],
       "tipo": "pessoal",
       "confidencial": false,
-      "urls": [],
-      "url_principal": null,
+      "urls": [
+        {
+          "tipo": "principal",
+          "url": "https://garimpo-promos-chi.vercel.app",
+          "rotulo": "página pública"
+        }
+      ],
+      "url_principal": "https://garimpo-promos-chi.vercel.app",
       "repos": [
         {
           "nome": "MichelModesto/afiliados",
@@ -975,8 +1171,14 @@
       ],
       "tipo": "cliente",
       "confidencial": false,
-      "urls": [],
-      "url_principal": null,
+      "urls": [
+        {
+          "tipo": "principal",
+          "url": "https://splend-closet.vercel.app",
+          "rotulo": "site"
+        }
+      ],
+      "url_principal": "https://splend-closet.vercel.app",
       "repos": [
         {
           "nome": "MichelModesto/splend-closet",
@@ -994,14 +1196,14 @@
         "arquivos_tocados": 87
       },
       "destaque": "showcase",
-      "thumb": null,
+      "thumb": "thumbs/splend-closet.jpg",
       "thumb_mobile": null,
       "thumbs_extra": [],
-      "thumb_hint": "Vestidos em cabides com paleta de cores suaves, estilo editorial"
+      "thumb_hint": null
     },
     {
       "id": "tarso",
-      "nome": "Camisas Sem Nome — votação",
+      "nome": "Camisas Sem Nome (votação)",
       "resumo": {
         "pt": "Site de votação das propostas de camisa de um time amador, com placar público e um voto por IP (guardado só como hash).",
         "en": "Voting site for an amateur team's jersey proposals, with a public scoreboard and one vote per IP (stored only as a hash).",
@@ -1449,7 +1651,7 @@
     },
     {
       "id": "pixel-architects",
-      "nome": "Michel Dev — landing de serviços",
+      "nome": "Michel Dev (landing de serviços)",
       "resumo": {
         "pt": "Landing page de serviços de criação de sites, gerada no Lovable.",
         "en": "Landing page for website-building services, generated with Lovable.",
@@ -1500,45 +1702,6 @@
       "thumb_mobile": null,
       "thumbs_extra": [],
       "thumb_hint": "Mockup de navegador com blocos de landing page",
-      "notas": [
-        "sem commits das identidades do Michel neste(s) repositório(s)"
-      ]
-    },
-    {
-      "id": "planyourtripitinerary",
-      "nome": "Plan Your Trip Itinerary",
-      "resumo": {
-        "pt": "Repositório reservado para um planejador de roteiros; está vazio no GitHub.",
-        "en": "Repository reserved for an itinerary planner; it is empty on GitHub.",
-        "es": "Repositorio reservado para un planificador de itinerarios; está vacío en GitHub."
-      },
-      "plataforma": "web",
-      "stack": [],
-      "tipo": "pessoal",
-      "confidencial": false,
-      "urls": [],
-      "url_principal": null,
-      "repos": [
-        {
-          "nome": "MichelModesto/planyourtripitinerary",
-          "publico": true,
-          "url": "https://github.com/MichelModesto/planyourtripitinerary"
-        }
-      ],
-      "repo_publico": true,
-      "git": {
-        "primeiro_commit": null,
-        "ultimo_commit": null,
-        "commits": 0,
-        "linhas_adicionadas": 0,
-        "linhas_removidas": 0,
-        "arquivos_tocados": 0
-      },
-      "destaque": "archive",
-      "thumb": null,
-      "thumb_mobile": null,
-      "thumbs_extra": [],
-      "thumb_hint": "Mapa dobrado com alfinetes",
       "notas": [
         "sem commits das identidades do Michel neste(s) repositório(s)"
       ]
