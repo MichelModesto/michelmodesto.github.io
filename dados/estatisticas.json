@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-17",
+  "gerado_em": "2026-12-20",
   "fonte": "git log --all --no-merges --numstat em repositórios locais (Dev/*) e clones dos repositórios do GitHub (MichelModesto, flexasealBR, r4mi-dev); commits deduplicados por SHA",
   "identidades": "8 e-mails/nomes do Michel (pessoal, Flexaseal, máquinas locais, noreply do GitHub, conta michelthedev)",
   "regras_limpeza": [
@@ -11,18 +11,18 @@
     "exclui dados gerados por script (pastas data/ ou dados/ com .json, games/geo/locais.json) e telas de referência de handoff"
   ],
   "total_bruto": {
-    "commits": 2049,
-    "linhas_adicionadas": 1886789,
-    "linhas_removidas": 7753282,
-    "arquivos_tocados": 53830,
-    "dias_ativos": 400
+    "commits": 2058,
+    "linhas_adicionadas": 1895375,
+    "linhas_removidas": 7754973,
+    "arquivos_tocados": 53957,
+    "dias_ativos": 401
   },
   "total_limpo": {
-    "commits": 1897,
-    "linhas_adicionadas": 828106,
-    "linhas_removidas": 158838,
-    "arquivos_tocados": 3837,
-    "dias_ativos": 394
+    "commits": 1906,
+    "linhas_adicionadas": 836690,
+    "linhas_removidas": 159624,
+    "arquivos_tocados": 3954,
+    "dias_ativos": 395
   },
   "usar": "total_limpo",
   "por_mes": [
@@ -184,9 +184,9 @@
     },
     {
       "mes": "2026-12",
-      "commits": 177,
-      "linhas_adicionadas": 51144,
-      "linhas_removidas": 14329
+      "commits": 186,
+      "linhas_adicionadas": 59728,
+      "linhas_removidas": 15115
     }
   ],
   "antes_de_2024_10": {
@@ -215,9 +215,9 @@
     },
     {
       "ano": "2026",
-      "commits": 1378,
-      "linhas_adicionadas": 692881,
-      "linhas_removidas": 131904
+      "commits": 1387,
+      "linhas_adicionadas": 701465,
+      "linhas_removidas": 132690
     }
   ],
   "por_projeto": [
@@ -225,28 +225,28 @@
       "id": "flexaseal-portal",
       "nome": "Portal Flexaseal",
       "tipo": "empresa",
-      "commits": 991,
-      "linhas_adicionadas": 474755,
-      "linhas_removidas": 105894,
-      "arquivos_tocados": 884
+      "commits": 992,
+      "linhas_adicionadas": 475399,
+      "linhas_removidas": 106264,
+      "arquivos_tocados": 888
     },
     {
       "id": "afiliados-auto",
       "nome": "Afiliados Auto",
       "tipo": "pessoal",
-      "commits": 152,
-      "linhas_adicionadas": 20070,
-      "linhas_removidas": 6423,
+      "commits": 154,
+      "linhas_adicionadas": 20121,
+      "linhas_removidas": 6440,
       "arquivos_tocados": 115
     },
     {
       "id": "biblioteca-agentes",
       "nome": "Biblioteca de agentes e skills",
       "tipo": "pessoal",
-      "commits": 125,
-      "linhas_adicionadas": 67793,
-      "linhas_removidas": 3573,
-      "arquivos_tocados": 648
+      "commits": 126,
+      "linhas_adicionadas": 75139,
+      "linhas_removidas": 3700,
+      "arquivos_tocados": 760
     },
     {
       "id": "miniparke",
@@ -288,9 +288,9 @@
       "id": "api-flexaseal",
       "nome": "API Flexaseal",
       "tipo": "empresa",
-      "commits": 41,
-      "linhas_adicionadas": 10693,
-      "linhas_removidas": 799,
+      "commits": 42,
+      "linhas_adicionadas": 10697,
+      "linhas_removidas": 800,
       "arquivos_tocados": 76
     },
     {
@@ -306,18 +306,18 @@
       "id": "flexaseal-app",
       "nome": "App Flexaseal",
       "tipo": "empresa",
-      "commits": 32,
-      "linhas_adicionadas": 34603,
-      "linhas_removidas": 8965,
-      "arquivos_tocados": 207
+      "commits": 35,
+      "linhas_adicionadas": 35098,
+      "linhas_removidas": 9220,
+      "arquivos_tocados": 208
     },
     {
       "id": "geoalmoco",
       "nome": "Games Lunch (GeoAlmoço)",
       "tipo": "pessoal",
-      "commits": 29,
-      "linhas_adicionadas": 23715,
-      "linhas_removidas": 2766,
+      "commits": 30,
+      "linhas_adicionadas": 23759,
+      "linhas_removidas": 2782,
       "arquivos_tocados": 349
     },
     {
@@ -572,8 +572,8 @@
     },
     "empresa": {
       "projetos": 8,
-      "commits": 1250,
-      "linhas_adicionadas": 581459
+      "commits": 1255,
+      "linhas_adicionadas": 582602
     },
     "estudo": {
       "projetos": 7,
@@ -582,8 +582,8 @@
     },
     "pessoal": {
       "projetos": 19,
-      "commits": 479,
-      "linhas_adicionadas": 180644
+      "commits": 483,
+      "linhas_adicionadas": 188085
     }
   },
   "maior_commit": {
@@ -597,27 +597,27 @@
   "linguagens_por_linhas_adicionadas": [
     {
       "linguagem": "JavaScript",
-      "linhas": 414899,
-      "pct": 50.1
+      "linhas": 415548,
+      "pct": 49.7
     },
     {
       "linguagem": "TypeScript (TSX)",
-      "linhas": 94543,
-      "pct": 11.4
+      "linhas": 94795,
+      "pct": 11.3
     },
     {
       "linguagem": "EJS",
       "linhas": 78105,
-      "pct": 9.4
+      "pct": 9.3
     },
     {
       "linguagem": "Markdown",
-      "linhas": 71381,
-      "pct": 8.6
+      "linhas": 74361,
+      "pct": 8.9
     },
     {
       "linguagem": "TypeScript",
-      "linhas": 48150,
+      "linhas": 48441,
       "pct": 5.8
     },
     {
@@ -627,17 +627,17 @@
     },
     {
       "linguagem": "JSON",
-      "linhas": 28336,
-      "pct": 3.4
+      "linhas": 31234,
+      "pct": 3.7
     },
     {
       "linguagem": "Python",
-      "linhas": 23558,
-      "pct": 2.8
+      "linhas": 24863,
+      "pct": 3.0
     },
     {
       "linguagem": "HTML",
-      "linhas": 14380,
+      "linhas": 14474,
       "pct": 1.7
     },
     {
@@ -647,7 +647,7 @@
     },
     {
       "linguagem": "Outros",
-      "linhas": 2752,
+      "linhas": 2763,
       "pct": 0.3
     },
     {
@@ -662,12 +662,12 @@
     },
     {
       "linguagem": "SVG",
-      "linhas": 955,
+      "linhas": 1016,
       "pct": 0.1
     },
     {
       "linguagem": "Shell",
-      "linhas": 877,
+      "linhas": 910,
       "pct": 0.1
     },
     {
@@ -677,7 +677,7 @@
     },
     {
       "linguagem": "Texto",
-      "linhas": 659,
+      "linhas": 669,
       "pct": 0.1
     },
     {
