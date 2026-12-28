@@ -291,6 +291,10 @@ html.pinned #manifesto{margin-top:-100vh}
 @keyframes pulse{50%{opacity:.25}}
 .dash{stroke-dasharray:6 7;animation:dash 6s linear infinite}
 @keyframes dash{to{stroke-dashoffset:-130}}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 48s linear infinite}
+.spin.rev{animation-duration:24s;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(1turn)}}
+@media (prefers-reduced-motion:reduce){.spin{animation:none}}
 
 /* CH 03 PERSONAL: the one blue chapter between two dark ones, so "mine" never reads as day job */
 .own-ch{background:var(--blue-deep);padding:110px 0 100px;position:relative;z-index:5;--muted:#c3c8f0;--line:rgba(255,255,255,.2)}
@@ -991,13 +995,20 @@ html.pinned #breakdown{margin-top:-100vh}
 
   // ---------- illustrated thumbnails (for projects without a public screenshot) ----------
   const gear = (x, y, r, teeth) => { const c = 2 * Math.PI * r / teeth; return `<circle class="w" cx="${x}" cy="${y}" r="${r}" stroke-width="9" stroke-dasharray="${(c * .45).toFixed(2)} ${(c * .55).toFixed(2)}"/><circle class="w" cx="${x}" cy="${y}" r="${r - 8}"/><circle class="o" cx="${x}" cy="${y}" r="${(r / 3.4).toFixed(1)}"/>`; };
+  // toothed wheel as one closed path; r = pitch radius, off = first tooth angle in degrees
+  const cog = (x, y, r, n, off = 0) => 'M' + Array.from({ length: n }, (_, i) => [[-.29, -4], [-.15, 4], [.15, 4], [.29, -4]].map(([k, h]) => {
+    const a = (off + (i + k) * 360 / n) * Math.PI / 180; return `${(x + (r + h) * Math.cos(a)).toFixed(1)} ${(y + (r + h) * Math.sin(a)).toFixed(1)}`; }).join('L')).join('L') + 'Z';
+  const ring = (x, y, r, n, f) => Array.from({ length: n }, (_, i) => { const a = i * 2 * Math.PI / n; return f((x + r * Math.cos(a)).toFixed(1), (y + r * Math.sin(a)).toFixed(1)); }).join('');
   const shirt = (x, y, c) => `<path class="${c}" d="M${x} ${y + 6}l10-6h4c2 4 10 4 12 0h4l10 6-4 10-6-2v26H${x + 10}v-26l-6 2Z"/>`;
   const browser = `<rect class="w" x="34" y="22" width="252" height="156" rx="10"/><path class="d" d="M34 42h252"/><g class="wf"><circle cx="46" cy="32" r="2.5"/><circle cx="55" cy="32" r="2.5"/><circle cx="64" cy="32" r="2.5"/></g>`;
   const ILL = {
     'bolao-mega-virada': `${[0,1,2].map(r => [0,1,2,3].map(c => `<circle class="${(r * 4 + c) % 5 === 1 ? 'o' : 'w'}" cx="${54 + c * 40}" cy="${56 + r * 44}" r="15"/>`).join('')).join('')}<rect class="w" x="216" y="40" width="72" height="118" rx="8"/><path class="d" d="M228 62h48M228 78h36M228 94h48M228 110h30"/><path class="o" d="M230 134l8 8 16-18"/>`,
     'homework-michel': `<rect class="w" x="44" y="26" width="132" height="148" rx="8"/><path class="d" d="M62 54h94M62 88h94M62 122h94"/><path class="o" d="M62 70h40M62 104h58"/><path class="w" d="M62 138h30"/><path class="o" d="M200 62l8 8 16-18"/><path class="d" d="M202 96l18 18M220 96l-18 18"/><path class="o" d="M200 142l8 8 16-18"/><path class="d" d="M240 62h40M240 106h40M240 146h40"/>`,
     'flexaseal-mascote': `<rect class="w" x="30" y="26" width="260" height="136" rx="8"/><path class="w" d="M130 178h60M160 162v16"/><rect class="o" x="190" y="26" width="76" height="30" rx="12"/><circle class="wf" cx="216" cy="40" r="3"/><circle class="wf" cx="240" cy="40" r="3"/><path class="w" d="M64 84h34l14 14v44H64Z"/><path class="d" d="M74 108h26M74 120h26"/><path class="o dash" d="M126 112h62"/><path class="o" d="M180 104l10 8-10 8"/><path class="w" d="M208 84h34l14 14v44h-48Z"/><text x="232" y="126" text-anchor="middle">PDF</text>`,
-    'flexaseal-portal': `<rect class="w" x="36" y="26" width="248" height="148" rx="10"/><path class="d" d="M36 48h248M98 48v126"/><circle class="of" cx="50" cy="37" r="3"/><circle class="wf" cx="60" cy="37" r="3"/><path class="d" d="M50 64h34M50 78h28M50 92h34M50 106h24M50 120h30"/><path class="o" d="M50 64h34"/><rect class="w" x="110" y="60" width="78" height="50" rx="6"/><path class="o" d="M118 100l14-14 12 8 16-20 20 12"/><rect class="w" x="196" y="60" width="76" height="50" rx="6"/><g class="wf"><rect x="206" y="88" width="9" height="14" rx="1"/><rect x="221" y="80" width="9" height="22" rx="1"/><rect x="236" y="72" width="9" height="30" rx="1"/><rect x="251" y="84" width="9" height="18" rx="1"/></g><path class="d" d="M110 124h162M110 138h162M110 152h162M110 166h162M150 118v50M206 118v50M244 118v50"/>`,
+    // a mechanical seal (what Flexaseal makes) as the hub of a gear pair, 24:12 teeth so they mesh while turning
+    'flexaseal-portal': `<g class="spin"><path class="w" d="${cog(130, 112, 70, 24)}"/><circle class="d" cx="130" cy="112" r="58"/>${ring(130, 112, 50, 8, (x, y) => `<circle class="d" cx="${x}" cy="${y}" r="4"/>`)}</g>
+      <circle class="df" cx="130" cy="112" r="40"/><circle class="w" cx="130" cy="112" r="40"/>${ring(130, 112, 33, 12, (x, y) => `<circle class="d" cx="${x}" cy="${y}" r="3"/>`)}<circle class="o" cx="130" cy="112" r="26"/><circle class="o" cx="130" cy="112" r="20"/><circle class="w" cx="130" cy="112" r="13"/><path class="w" d="M126 99.6v5h8v-5"/>
+      <g class="spin rev"><path class="o" d="${cog(220.9, 59.5, 35, 12, 15)}"/><circle class="d" cx="220.9" cy="59.5" r="23"/>${ring(220.9, 59.5, 16, 6, (x, y) => `<circle class="d" cx="${x}" cy="${y}" r="3"/>`)}</g><circle class="w" cx="220.9" cy="59.5" r="7"/>`,
     'r4mi-portal': `${gear(92, 84, 30, 10)}<path class="w" d="M170 96a34 34 0 0 1 68 0"/><path class="o" d="M204 96l18-20"/><circle class="wf" cx="204" cy="96" r="3"/><path class="d" d="M250 96a20 20 0 0 1 40 0"/><path class="w" d="M270 96l-8-14"/><path class="w" d="M30 152h264"/><g class="d"><circle cx="52" cy="162" r="8"/><circle cx="112" cy="162" r="8"/><circle cx="172" cy="162" r="8"/><circle cx="232" cy="162" r="8"/><circle cx="282" cy="162" r="8"/></g><rect class="w" x="60" y="130" width="26" height="22" rx="3"/><rect class="o" x="140" y="130" width="26" height="22" rx="3"/><rect class="w" x="220" y="130" width="26" height="22" rx="3"/>`,
     'api-flexaseal': `<path class="d" style="opacity:.45" d="M0 40h320M0 80h320M0 120h320M0 160h320M40 0v200M80 0v200M120 0v200M160 0v200M200 0v200M240 0v200M280 0v200"/><rect class="w" x="34" y="62" width="44" height="76" rx="8"/><path class="d" d="M48 128h16"/><rect class="w" x="134" y="54" width="52" height="92" rx="6"/><path class="w" d="M134 84h52M134 114h52"/><g class="of"><circle cx="146" cy="69" r="3"/><circle cx="146" cy="99" r="3"/><circle cx="146" cy="129" r="3"/></g><path class="w" d="M242 66v68c0 8 44 8 44 0V66"/><ellipse class="w" cx="264" cy="66" rx="22" ry="8"/><path class="d" d="M242 90c0 8 44 8 44 0M242 112c0 8 44 8 44 0"/><path class="o dash" d="M80 100h52M188 100h52"/><text x="56" y="160" text-anchor="middle">APP</text><text x="160" y="166" text-anchor="middle">API</text><text x="264" y="160" text-anchor="middle">DB</text>`,
     'app-r4mi': `<rect class="w" x="118" y="14" width="84" height="172" rx="14"/><path class="d" d="M148 24h24"/><path class="o" d="M132 52l5 5 9-10M132 80l5 5 9-10M132 108l5 5 9-10"/><path class="d" d="M156 52h32M156 80h28M156 108h32M156 136h24"/><rect class="d" x="132" y="130" width="12" height="12" rx="2"/><circle class="w" cx="256" cy="100" r="30"/><circle class="o" cx="256" cy="100" r="18"/><circle class="w" cx="256" cy="100" r="7"/><circle class="d" cx="64" cy="100" r="26"/><path class="d" d="M64 74v52M38 100h52"/><circle class="of pulse" cx="64" cy="100" r="4"/>`,
@@ -1064,7 +1075,7 @@ html.pinned #breakdown{margin-top:-100vh}
   const own = ids => ids.map(id => byId[id]).filter(Boolean);
   $('#owngrid').innerHTML = own(['geoalmoco', 'planejador-viagens', 'michel-code-house', 'studoworldcup', 'planejador-elencos', 'guia-planejaviagem'])
     .map(p => `<article class="own-p">${thumb(p)}<h3>${esc(p.nome)}</h3><p data-r="${p.id}"></p>${link(p)}</article>`).join('');
-  $('#ownrows').innerHTML = own(['miniparke', 'nickyfotografa', 'splend-closet', 'pathfinders', 'opsprimer']).map(row).join('');
+  $('#ownrows').innerHTML = own(['biblioteca-agentes', 'analista-cambio', 'miniparke', 'nickyfotografa', 'splend-closet', 'pathfinders', 'opsprimer']).map(row).join('');
 
   $('#groups').innerHTML = GORDER.map(pl => {
     const list = P.filter(p => p.plataforma === pl).sort((x, y) => order[x.destaque] - order[y.destaque]);
