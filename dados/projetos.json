@@ -1,14 +1,14 @@
 {
-  "gerado_em": "2026-12-27",
-  "total": 38,
+  "gerado_em": "2026-12-28",
+  "total": 39,
   "projetos": [
     {
       "id": "flexaseal-portal",
       "nome": "Portal Flexaseal",
       "resumo": {
-        "pt": "Portal web interno (ERP) da Flexaseal Brasil, usado no dia a dia da empresa para gestão comercial, produção e indicadores.",
-        "en": "Internal web portal (ERP) for Flexaseal Brasil, used daily across sales, production and reporting.",
-        "es": "Portal web interno (ERP) de Flexaseal Brasil, usado a diario para gestión comercial, producción e indicadores."
+        "pt": "Portal web interno (ERP) da Flexaseal Brasil, usado no dia a dia da empresa para gestão comercial, produção e indicadores. Inclui um assistente de IA que responde a partir dos documentos internos (RAG).",
+        "en": "Internal web portal (ERP) for Flexaseal Brasil, used daily across sales, production and reporting. Includes an AI assistant that answers from internal documents (RAG).",
+        "es": "Portal web interno (ERP) de Flexaseal Brasil, usado a diario para gestión comercial, producción e indicadores. Incluye un asistente de IA que responde a partir de los documentos internos (RAG)."
       },
       "plataforma": "web",
       "stack": [
@@ -50,6 +50,7 @@
         "Prometheus (prom-client)",
         "Puppeteer",
         "Python",
+        "RAG",
         "Sass",
         "SheetJS",
         "Shell",
@@ -82,11 +83,11 @@
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2024-12-02",
-        "ultimo_commit": "2026-12-23",
-        "commits": 1002,
-        "linhas_adicionadas": 481934,
-        "linhas_removidas": 108195,
-        "arquivos_tocados": 892
+        "ultimo_commit": "2026-12-28",
+        "commits": 1004,
+        "linhas_adicionadas": 483322,
+        "linhas_removidas": 108720,
+        "arquivos_tocados": 893
       },
       "destaque": "highlight",
       "thumb": null,
@@ -468,6 +469,49 @@
       "thumb_hint": "Hero institucional com selo mecânico em corte e fundo industrial"
     },
     {
+      "id": "sql-mcp-demo",
+      "nome": "SQL MCP Demo",
+      "resumo": {
+        "pt": "Servidor MCP que deixa o Claude responder perguntas sobre o banco SQL de uma empresa: só leitura, permissão por usuário e registro de cada acesso. Dados fictícios.",
+        "en": "MCP server that lets Claude answer questions from a company SQL database: read-only, per-user permissions and a log of every access. Fictional data.",
+        "es": "Servidor MCP que permite a Claude responder preguntas sobre la base SQL de una empresa: solo lectura, permisos por usuario y registro de cada acceso. Datos ficticios."
+      },
+      "plataforma": "tool/automation",
+      "stack": [
+        "JavaScript",
+        "MCP",
+        "Node.js",
+        "SQL",
+        "SQLite",
+        "Zod"
+      ],
+      "tipo": "pessoal",
+      "confidencial": false,
+      "urls": [],
+      "url_principal": null,
+      "repos": [
+        {
+          "nome": "MichelModesto/sql-mcp-demo",
+          "publico": true,
+          "url": "https://github.com/MichelModesto/sql-mcp-demo"
+        }
+      ],
+      "repo_publico": true,
+      "git": {
+        "primeiro_commit": "2026-12-28",
+        "ultimo_commit": "2026-12-28",
+        "commits": 1,
+        "linhas_adicionadas": 456,
+        "linhas_removidas": 0,
+        "arquivos_tocados": 6
+      },
+      "destaque": "highlight",
+      "thumb": "thumbs/sql-mcp-demo.jpg",
+      "thumb_mobile": null,
+      "thumbs_extra": [],
+      "thumb_hint": null
+    },
+    {
       "id": "flexaseal-mascote",
       "nome": "Mascote Flexaseal",
       "resumo": {
@@ -777,10 +821,10 @@
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-10-13",
-        "ultimo_commit": "2026-12-27",
-        "commits": 68,
-        "linhas_adicionadas": 20333,
-        "linhas_removidas": 3206,
+        "ultimo_commit": "2026-12-28",
+        "commits": 70,
+        "linhas_adicionadas": 20383,
+        "linhas_removidas": 3239,
         "arquivos_tocados": 186
       },
       "destaque": "highlight",
@@ -963,11 +1007,11 @@
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-05-14",
-        "ultimo_commit": "2026-12-27",
-        "commits": 186,
-        "linhas_adicionadas": 22553,
-        "linhas_removidas": 7263,
-        "arquivos_tocados": 123
+        "ultimo_commit": "2026-12-28",
+        "commits": 209,
+        "linhas_adicionadas": 24325,
+        "linhas_removidas": 8117,
+        "arquivos_tocados": 127
       },
       "destaque": "highlight",
       "thumb": null,
@@ -1468,11 +1512,11 @@
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-07-29",
-        "ultimo_commit": "2026-12-23",
-        "commits": 132,
-        "linhas_adicionadas": 89827,
-        "linhas_removidas": 3732,
-        "arquivos_tocados": 1164
+        "ultimo_commit": "2026-12-28",
+        "commits": 139,
+        "linhas_adicionadas": 90063,
+        "linhas_removidas": 3884,
+        "arquivos_tocados": 1165
       },
       "destaque": "showcase",
       "thumb": null,

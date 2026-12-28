@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-27",
-  "total_projetos": 38,
+  "gerado_em": "2026-12-28",
+  "total_projetos": 39,
   "categorias": {
     "linguagens": [
       {
         "nome": "JavaScript",
-        "projetos": 28,
+        "projetos": 29,
         "ids": [
           "flexaseal-portal",
           "r4mi-portal",
@@ -13,6 +13,7 @@
           "flexaseal-app",
           "rh-flexaseal",
           "site-flexaseal",
+          "sql-mcp-demo",
           "planejador-elencos",
           "guia-planejaviagem",
           "homework-michel",
@@ -127,10 +128,11 @@
       },
       {
         "nome": "SQL",
-        "projetos": 6,
+        "projetos": 7,
         "ids": [
           "flexaseal-portal",
           "rh-flexaseal",
+          "sql-mcp-demo",
           "planejador-viagens",
           "afiliados-auto",
           "miniparke",
@@ -509,13 +511,14 @@
     "back-end": [
       {
         "nome": "Node.js",
-        "projetos": 8,
+        "projetos": 9,
         "ids": [
           "flexaseal-portal",
           "r4mi-portal",
           "api-flexaseal",
           "rh-flexaseal",
           "site-flexaseal",
+          "sql-mcp-demo",
           "michel-code-house",
           "geoalmoco",
           "todolist-fullstack"
@@ -786,6 +789,13 @@
         "ids": [
           "pathfinders"
         ]
+      },
+      {
+        "nome": "SQLite",
+        "projetos": 1,
+        "ids": [
+          "sql-mcp-demo"
+        ]
       }
     ],
     "infra/deploy": [
@@ -942,7 +952,21 @@
         ]
       },
       {
+        "nome": "MCP",
+        "projetos": 1,
+        "ids": [
+          "sql-mcp-demo"
+        ]
+      },
+      {
         "nome": "OpenAI API",
+        "projetos": 1,
+        "ids": [
+          "flexaseal-portal"
+        ]
+      },
+      {
+        "nome": "RAG",
         "projetos": 1,
         "ids": [
           "flexaseal-portal"
@@ -1137,6 +1161,17 @@
         ]
       },
       {
+        "nome": "Zod",
+        "projetos": 5,
+        "ids": [
+          "sql-mcp-demo",
+          "miniparke",
+          "projetoh",
+          "pathfinders",
+          "pixel-architects"
+        ]
+      },
+      {
         "nome": "Babel",
         "projetos": 4,
         "ids": [
@@ -1144,16 +1179,6 @@
           "r4mi-portal",
           "app-r4mi",
           "projetoh"
-        ]
-      },
-      {
-        "nome": "Zod",
-        "projetos": 4,
-        "ids": [
-          "miniparke",
-          "projetoh",
-          "pathfinders",
-          "pixel-architects"
         ]
       },
       {
