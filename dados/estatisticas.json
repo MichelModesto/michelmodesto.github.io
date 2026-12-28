@@ -11,16 +11,16 @@
     "exclui dados gerados por script (pastas data/ ou dados/ com .json, games/geo/locais.json) e telas de referência de handoff"
   ],
   "total_bruto": {
-    "commits": 2172,
-    "linhas_adicionadas": 1926663,
-    "linhas_removidas": 7760245,
+    "commits": 2173,
+    "linhas_adicionadas": 1926665,
+    "linhas_removidas": 7760419,
     "arquivos_tocados": 54579,
     "dias_ativos": 406
   },
   "total_limpo": {
-    "commits": 1996,
-    "linhas_adicionadas": 865175,
-    "linhas_removidas": 164398,
+    "commits": 1997,
+    "linhas_adicionadas": 865177,
+    "linhas_removidas": 164572,
     "arquivos_tocados": 4395,
     "dias_ativos": 400
   },
@@ -184,9 +184,9 @@
     },
     {
       "mes": "2026-12",
-      "commits": 276,
-      "linhas_adicionadas": 88213,
-      "linhas_removidas": 19889
+      "commits": 277,
+      "linhas_adicionadas": 88215,
+      "linhas_removidas": 20063
     }
   ],
   "antes_de_2024_10": {
@@ -215,9 +215,9 @@
     },
     {
       "ano": "2026",
-      "commits": 1477,
-      "linhas_adicionadas": 729950,
-      "linhas_removidas": 137464
+      "commits": 1478,
+      "linhas_adicionadas": 729952,
+      "linhas_removidas": 137638
     }
   ],
   "por_projeto": [
@@ -342,9 +342,9 @@
       "id": "perfil-github",
       "nome": "Perfil GitHub + painel pessoal",
       "tipo": "pessoal",
-      "commits": 21,
-      "linhas_adicionadas": 2560,
-      "linhas_removidas": 205,
+      "commits": 22,
+      "linhas_adicionadas": 2562,
+      "linhas_removidas": 379,
       "arquivos_tocados": 26
     },
     {
@@ -591,8 +591,8 @@
     },
     "pessoal": {
       "projetos": 20,
-      "commits": 561,
-      "linhas_adicionadas": 208647
+      "commits": 562,
+      "linhas_adicionadas": 208649
     }
   },
   "maior_commit": {
@@ -655,7 +655,7 @@
     },
     {
       "linguagem": "Outros",
-      "linhas": 2792,
+      "linhas": 2794,
       "pct": 0.3
     },
     {

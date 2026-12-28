@@ -1059,9 +1059,9 @@
       "id": "splend-closet",
       "nome": "Splend Closet",
       "resumo": {
-        "pt": "Landing page de uma marca de vestidos, com quatro variações de hero animado.",
-        "en": "Landing page for a dress brand, with four animated hero variations.",
-        "es": "Landing page de una marca de vestidos, con cuatro variaciones de hero animado."
+        "pt": "Loja de uma marca de vestidos em três temas visuais, com catálogo, página da peça, sacola e painel para a dona editar tudo.",
+        "en": "Store for a dress brand in three visual themes, with catalog, product pages, bag and an admin panel for the owner.",
+        "es": "Tienda de una marca de vestidos en tres temas visuales, con catálogo, página de producto, bolsa y panel para la dueña."
       },
       "plataforma": "web",
       "stack": [
@@ -1078,11 +1078,11 @@
       "urls": [
         {
           "tipo": "principal",
-          "url": "https://splend-closet.vercel.app",
+          "url": "https://splend-closet.vercel.app/luz",
           "rotulo": "site"
         }
       ],
-      "url_principal": "https://splend-closet.vercel.app",
+      "url_principal": "https://splend-closet.vercel.app/luz",
       "repos": [],
       "repo_publico": false,
       "git": {
@@ -1473,10 +1473,10 @@
       "repo_publico": true,
       "git": {
         "primeiro_commit": "2024-10-25",
-        "ultimo_commit": "2026-12-22",
-        "commits": 21,
-        "linhas_adicionadas": 2560,
-        "linhas_removidas": 205,
+        "ultimo_commit": "2026-12-28",
+        "commits": 22,
+        "linhas_adicionadas": 2562,
+        "linhas_removidas": 379,
         "arquivos_tocados": 26
       },
       "destaque": "archive",
@@ -1501,14 +1501,8 @@
       "confidencial": false,
       "urls": [],
       "url_principal": null,
-      "repos": [
-        {
-          "nome": "MichelModesto/testeautomacaoX",
-          "publico": true,
-          "url": "https://github.com/MichelModesto/testeautomacaoX"
-        }
-      ],
-      "repo_publico": true,
+      "repos": [],
+      "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-08-18",
         "ultimo_commit": "2026-08-18",
