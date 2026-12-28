@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Michel Modesto, Full Stack Developer</title>
-<meta name="description" content="Michel Modesto, full stack developer in São Paulo, open to relocating to Europe, Australia and North America. A portfolio told in nine chapters.">
+<meta name="description" content="Michel Modesto, full stack developer in São Paulo, open to new challenges in Europe, Australia and North America. A portfolio told in ten chapters.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://michelmodesto.github.io/">
 <meta property="og:title" content="Michel Modesto, Full Stack Developer">
-<meta property="og:description" content="Full stack developer in São Paulo, open to relocating to Europe, Australia and North America.">
+<meta property="og:description" content="Full stack developer in São Paulo, open to new challenges in Europe, Australia and North America.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -292,7 +292,18 @@ html.pinned #manifesto{margin-top:-100vh}
 .dash{stroke-dasharray:6 7;animation:dash 6s linear infinite}
 @keyframes dash{to{stroke-dashoffset:-130}}
 
-/* CH 03 WEB + CATALOG */
+/* CH 03 PERSONAL: the one blue chapter between two dark ones, so "mine" never reads as day job */
+.own-ch{background:var(--blue-deep);padding:110px 0 100px;position:relative;z-index:5;--muted:#c3c8f0;--line:rgba(255,255,255,.2)}
+.own-grid{display:grid;gap:56px 40px}
+.own-p{min-width:0}
+.own-p .th{border-radius:var(--r)}
+.own-p h3{font-size:clamp(26px,3vw,40px);font-weight:400;letter-spacing:-.025em;line-height:1.05;margin:20px 0 10px}
+.own-p p{color:#dfe2fa;max-width:52ch;margin-bottom:14px}
+.own-more{font-size:clamp(22px,2.2vw,28px);font-weight:400;letter-spacing:-.02em;margin:88px 0 20px}
+.own-ch .row .rs,.own-ch .stk{color:#c3c8f0}
+@media (min-width:861px){.own-grid{grid-template-columns:1fr 1fr}.own-p:nth-child(even){position:relative;top:96px}.own-more{margin-top:184px}}
+
+/* CH 04 WEB + CATALOG */
 .cat{background:var(--ink);padding:90px 0 120px;position:relative;z-index:5}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .tabs button{font:500 14px/1 var(--sans);color:var(--paper);background:var(--ink-2);border:1px solid var(--line);border-radius:999px;padding:11px 16px;cursor:pointer;display:inline-flex;gap:8px;align-items:baseline;transition:background .2s,color .2s,border-color .2s}
@@ -375,7 +386,7 @@ html.pinned .pcard{width:min(300px,22vw)}
 html.pinned .pcard .art{aspect-ratio:auto;height:min(46vh,400px)}
 html.pinned .dcard.on{opacity:1;transform:none;border-color:var(--or)}
 
-/* CH 05 SKILLS */
+/* CH 06 SKILLS */
 .skills{position:relative;z-index:5;background:var(--ink);padding:110px 0 110px;overflow:hidden}
 .skills::before{content:"";position:absolute;inset:0;pointer-events:none;background:
   radial-gradient(50% 40% at 90% 0%,rgba(73,80,242,.35),transparent 70%),
@@ -397,7 +408,7 @@ html.pinned .dcard.on{opacity:1;transform:none;border-color:var(--or)}
 .spk strong{display:block;font-size:clamp(24px,2.6vw,34px);font-weight:400;letter-spacing:-.02em}
 .spk .mono{color:var(--or);margin-top:4px}
 
-/* CH 07 COMMITS + CH 08 CODE */
+/* CH 08 COMMITS + CH 09 CODE */
 .commits,.code{position:relative;z-index:5;background:var(--ink);padding:100px 0;overflow:hidden}
 .glow{position:absolute;inset:0;pointer-events:none;opacity:.35;background:radial-gradient(80% 60% at 60% 110%,rgba(73,80,242,.75),transparent 70%)}
 .code .glow{background:radial-gradient(70% 60% at 30% -10%,rgba(255,107,44,.45),transparent 70%)}
@@ -454,7 +465,7 @@ html.pinned .commits,html.pinned .code{height:100vh;padding:0;display:flex;align
 .prow .meta{overflow-wrap:anywhere}
 html.pinned #breakdown{margin-top:-100vh}
 
-/* CH 09 CONTACT */
+/* CH 10 CONTACT */
 .contact{background:var(--blue);padding:90px 0 0;overflow:hidden;color:#fff}
 .contact .wrap{position:relative}
 .ct-grid{display:grid;gap:36px;position:relative}
@@ -495,7 +506,7 @@ html.pinned #breakdown{margin-top:-100vh}
   </a>
   <div class="nav-r">
     <nav class="links" data-ta="aria-label:nav.aria" aria-label="Chapters">
-      <a href="#manifesto" data-t="nav.who">Who</a><a href="#work" data-t="nav.work">Work</a><a href="#web" data-t="nav.web">Web</a><a href="#mobile" data-t="nav.mobile">Mobile</a><a href="#skills" data-t="nav.skills">Skills</a><a href="#ai" data-t="nav.ai">AI</a><a href="#code" data-t="nav.code">Code</a><a href="#contact" data-t="nav.contact">Contact</a>
+      <a href="#manifesto" data-t="nav.who">Who</a><a href="#work" data-t="nav.work">Work</a><a href="#personal" data-t="nav.own">Personal</a><a href="#web" data-t="nav.web">Web</a><a href="#mobile" data-t="nav.mobile">Mobile</a><a href="#skills" data-t="nav.skills">Skills</a><a href="#ai" data-t="nav.ai">AI</a><a href="#code" data-t="nav.code">Code</a><a href="#contact" data-t="nav.contact">Contact</a>
     </nav>
     <div class="lang" role="group" data-ta="aria-label:nav.lang" aria-label="Language">
       <button type="button" data-lang="pt" lang="pt-BR" aria-label="Português">PT</button><button type="button" data-lang="en" lang="en" aria-label="English">EN</button><button type="button" data-lang="es" lang="es" aria-label="Español">ES</button>
@@ -518,7 +529,7 @@ html.pinned #breakdown{margin-top:-100vh}
   <div class="dk-menu">
     <svg class="dk-mark" viewBox="0 0 16 16" aria-hidden="true"><rect x="1" y="1" width="14" height="14" rx="4" fill="#fff"/><path d="M4 11V5l2.2 3L8 5l1.8 3L12 5v6" fill="none" stroke="#121d45" stroke-width="1.4" stroke-linejoin="round"/></svg>
     <strong>Michel Modesto</strong>
-    <nav data-ta="aria-label:dk.sections" aria-label="Sections"><a href="#work" data-t="dk.m.work">Work</a><a href="#web" data-t="dk.m.archive">Archive</a><a class="dk-x" href="#mobile" data-t="dk.m.mobile">Mobile</a><a href="#skills" data-t="dk.m.skills">Skills</a><a href="#commits" data-t="dk.m.commits">Commits</a><a class="dk-x" href="#code" data-t="dk.m.code">Code</a><a href="#contact" data-t="dk.m.contact">Contact</a></nav>
+    <nav data-ta="aria-label:dk.sections" aria-label="Sections"><a href="#work" data-t="dk.m.work">Work</a><a href="#personal" data-t="dk.m.own">Personal</a><a href="#web" data-t="dk.m.archive">Archive</a><a class="dk-x" href="#mobile" data-t="dk.m.mobile">Mobile</a><a href="#skills" data-t="dk.m.skills">Skills</a><a href="#commits" data-t="dk.m.commits">Commits</a><a class="dk-x" href="#code" data-t="dk.m.code">Code</a><a href="#contact" data-t="dk.m.contact">Contact</a></nav>
     <div class="dk-right">
       <button class="dk-clean" type="button" id="dk-sort" aria-pressed="false" data-t="dk.sort"></button>
       <button class="dk-clean" type="button" id="dk-tidy" data-t="dk.clean"></button>
@@ -575,7 +586,7 @@ html.pinned #breakdown{margin-top:-100vh}
 <section class="work" id="work" aria-labelledby="h-work">
   <div class="wrap">
     <div class="sec-head">
-      <div><div class="label mono" data-t="w.label">Chapter 02: Highlights</div><h2 id="h-work" data-th="w.h2"></h2></div>
+      <div><div class="label mono" data-t="w.label">Chapter 02: Day job</div><h2 id="h-work" data-th="w.h2"></h2></div>
       <p class="note" id="wnote" data-t="w.note"></p>
     </div>
     <div class="work-grid">
@@ -591,11 +602,24 @@ html.pinned #breakdown{margin-top:-100vh}
   </div>
 </section>
 
-<!-- CHAPTER 03 — WEB: every project, by platform (filter) -->
+<!-- CHAPTER 03 — PERSONAL PROJECTS -->
+<section class="own-ch" id="personal" aria-labelledby="h-own">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="label mono" data-t="o.label">Chapter 03: Personal projects</div><h2 id="h-own" data-th="o.h2"></h2></div>
+      <p class="note" data-t="o.note"></p>
+    </div>
+    <div class="own-grid" id="owngrid"></div>
+    <h3 class="own-more" data-t="o.more"></h3>
+    <div id="ownrows"></div>
+  </div>
+</section>
+
+<!-- CHAPTER 04 — WEB: every project, by platform (filter) -->
 <section class="cat" id="web" aria-labelledby="h-web">
   <div class="wrap">
     <div class="sec-head">
-      <div><div class="label mono" data-t="c.label">Chapter 03: Web</div><h2 id="h-web" data-th="c.h2"></h2></div>
+      <div><div class="label mono" data-t="c.label">Chapter 04: Web</div><h2 id="h-web" data-th="c.h2"></h2></div>
       <p class="note" id="cnote" data-t="c.note"></p>
     </div>
     <div class="tabs" id="tabs" role="group" data-ta="aria-label:c.filter"></div>
@@ -604,12 +628,12 @@ html.pinned #breakdown{margin-top:-100vh}
   </div>
 </section>
 
-<!-- CHAPTER 04 — MOBILE (pinned deck of phones) -->
+<!-- CHAPTER 05 — MOBILE (pinned deck of phones) -->
 <section class="film mob" id="mobile" aria-labelledby="h-mob">
   <div class="bg1"></div><div class="bg2"></div>
   <div class="wrap film-grid">
     <div>
-      <div class="label mono" data-t="mb.label">Chapter 04: Mobile</div>
+      <div class="label mono" data-t="mb.label">Chapter 05: Mobile</div>
       <h2 id="h-mob" data-th="mb.h2"></h2>
       <p class="sub" data-t="mb.sub"></p>
       <div class="gauge" aria-hidden="true"><div class="rail"><i></i></div><div><div class="step-n">01</div><div class="step-w mono"></div></div></div>
@@ -621,11 +645,11 @@ html.pinned #breakdown{margin-top:-100vh}
   </div>
 </section>
 
-<!-- CHAPTER 05 — SKILLS -->
+<!-- CHAPTER 06 — SKILLS -->
 <section class="skills" id="skills" aria-labelledby="h-sk">
   <div class="wrap">
     <div class="sec-head">
-      <div><div class="label mono" data-t="sk.label">Chapter 05: Skills</div><h2 id="h-sk" data-th="sk.h2"></h2></div>
+      <div><div class="label mono" data-t="sk.label">Chapter 06: Skills</div><h2 id="h-sk" data-th="sk.h2"></h2></div>
       <p class="note" id="sknote" data-t="sk.note"></p>
     </div>
     <div class="sk-grid" id="skgrid"></div>
@@ -636,12 +660,12 @@ html.pinned #breakdown{margin-top:-100vh}
   </div>
 </section>
 
-<!-- CHAPTER 06 — HOW I WORK WITH AI (pinned deck, warm to cool) -->
+<!-- CHAPTER 07 — HOW I WORK WITH AI (pinned deck, warm to cool) -->
 <section class="film ai" id="ai" aria-labelledby="h-ai">
   <div class="bg1"></div><div class="bg2"></div>
   <div class="wrap film-grid">
     <div>
-      <div class="label mono" data-t="ai.label">Chapter 06: How I work with AI</div>
+      <div class="label mono" data-t="ai.label">Chapter 07: How I work with AI</div>
       <h2 id="h-ai" data-th="ai.h2"></h2>
       <p class="sub" data-t="ai.sub"></p>
       <div class="gauge" aria-hidden="true"><div class="rail"><i></i></div><div><div class="step-n">01</div><div class="step-w mono"></div></div></div>
@@ -662,12 +686,12 @@ html.pinned #breakdown{margin-top:-100vh}
   </div>
 </section>
 
-<!-- CHAPTER 07 — COMMITS (pinned counter, real monthly numbers) -->
+<!-- CHAPTER 08 — COMMITS (pinned counter, real monthly numbers) -->
 <section class="commits" id="commits" aria-labelledby="h-commits">
   <div class="glow"></div>
   <div class="wrap c-grid">
     <div>
-      <h2 class="label mono" id="h-commits" data-t="cm.label">Chapter 07: Commits</h2>
+      <h2 class="label mono" id="h-commits" data-t="cm.label">Chapter 08: Commits</h2>
       <div class="counter" style="margin-top:26px">
         <div class="thermo" aria-hidden="true"><i id="therm"></i><small style="top:-4px" id="thtop"></small><small style="bottom:-2px">0</small></div>
         <div>
@@ -684,12 +708,12 @@ html.pinned #breakdown{margin-top:-100vh}
   </div>
 </section>
 
-<!-- CHAPTER 08 — CODE (pinned: lines added and removed, month by month) -->
+<!-- CHAPTER 09 — CODE (pinned: lines added and removed, month by month) -->
 <section class="code" id="code" aria-labelledby="h-code">
   <div class="glow"></div>
   <div class="wrap c-grid">
     <div>
-      <h2 class="label mono" id="h-code" data-t="cd.label">Chapter 08: Code</h2>
+      <h2 class="label mono" id="h-code" data-t="cd.label">Chapter 09: Code</h2>
       <div class="lc">
         <div><div class="n2" id="ladd"></div><div class="mono" data-t="cd.added"></div></div>
         <div><div class="n2 rem" id="lrem"></div><div class="mono" data-t="cd.removed"></div></div>
@@ -706,7 +730,7 @@ html.pinned #breakdown{margin-top:-100vh}
   </div>
 </section>
 
-<!-- CHAPTER 08b — BREAKDOWN SHEET (slides over the pinned code chapter) -->
+<!-- CHAPTER 09b — BREAKDOWN SHEET (slides over the pinned code chapter) -->
 <section class="sheet bd" id="breakdown" aria-labelledby="h-bd">
   <div class="wrap bd-grid">
     <div>
@@ -722,13 +746,13 @@ html.pinned #breakdown{margin-top:-100vh}
   </div>
 </section>
 
-<!-- CHAPTER 09 — CONTACT -->
+<!-- CHAPTER 10 — CONTACT -->
 <section class="sheet contact" id="contact" aria-labelledby="h-ct">
   <div class="wrap">
     <div class="ct-grid">
       <div>
-        <div class="label mono" data-t="ct.label">Chapter 09: Contact</div>
-        <h2 id="h-ct" data-t="ct.h2">Hiring in Europe, Australia and North America? The door is open.</h2>
+        <div class="label mono" data-t="ct.label">Chapter 10: Contact</div>
+        <h2 id="h-ct" data-t="ct.h2">Open to new challenges in Europe, Australia and North America.</h2>
         <ul class="cl">
           <li class="rv"><a href="mailto:michel.mx10@gmail.com"><span class="k mono">E-mail</span><span class="v">michel.mx10@gmail.com</span><span aria-hidden="true">→</span></a></li>
           <li class="rv"><a href="https://wa.me/5511932004481" target="_blank" rel="noopener"><span class="k mono">WhatsApp</span><span class="v">+55 11 93200-4481</span><span aria-hidden="true">→</span></a></li>
@@ -743,7 +767,7 @@ html.pinned #breakdown{margin-top:-100vh}
         <svg viewBox="0 0 220 220">
           <defs><path id="circ" d="M110 110m-82 0a82 82 0 1 1 164 0a82 82 0 1 1-164 0"/></defs>
           <circle cx="110" cy="110" r="106" fill="#fff"/>
-          <g class="ring"><text font-family="JetBrains Mono" font-size="11" letter-spacing="1" fill="#2b31d4"><textPath href="#circ" textLength="508" lengthAdjust="spacing" data-t="ct.seal">OPEN TO RELOCATE · EUROPE · AUSTRALIA · NORTH AMERICA ·</textPath></text></g>
+          <g class="ring"><text font-family="JetBrains Mono" font-size="11" letter-spacing="1" fill="#2b31d4"><textPath href="#circ" textLength="508" lengthAdjust="spacing" data-t="ct.seal">OPEN TO NEW CHALLENGES · EUROPE · AUSTRALIA · NORTH AMERICA ·</textPath></text></g>
           <circle cx="110" cy="110" r="56" fill="#2b31d4"/>
           <path d="M80 128V92l15 21 15-21 15 21 15-21v36" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
         </svg>
@@ -786,142 +810,145 @@ html.pinned #breakdown{margin-top:-100vh}
   const I18N = {
     en: {
       'doc.title': 'Michel Modesto, Full Stack Developer',
-      'doc.desc': 'Michel Modesto, full stack developer in São Paulo, open to relocating to Europe, Australia and North America. A portfolio told in nine chapters.',
-      'nav.who': 'Who', 'nav.work': 'Work', 'nav.web': 'Web', 'nav.mobile': 'Mobile', 'nav.skills': 'Skills', 'nav.ai': 'AI', 'nav.code': 'Code', 'nav.contact': 'Contact',
+      'doc.desc': 'Michel Modesto, full stack developer in São Paulo, open to new challenges in Europe, Australia and North America. A portfolio told in ten chapters.',
+      'nav.who': 'Who', 'nav.work': 'Work', 'nav.own': 'Personal', 'nav.web': 'Web', 'nav.mobile': 'Mobile', 'nav.skills': 'Skills', 'nav.ai': 'AI', 'nav.code': 'Code', 'nav.contact': 'Contact',
       'nav.cta': 'Get in touch', 'nav.brand': 'Full stack developer.<br>São Paulo, Brazil.<br>Open to relocate.', 'nav.aria': 'Chapters', 'nav.lang': 'Language', 'nav.home': 'Michel Modesto, back to top',
-      'dk.m.work': 'Work', 'dk.m.archive': 'Archive', 'dk.m.mobile': 'Mobile', 'dk.m.skills': 'Skills', 'dk.m.commits': 'Commits', 'dk.m.code': 'Code', 'dk.m.contact': 'Contact', 'dk.sections': 'Sections',
+      'dk.m.work': 'Work', 'dk.m.own': 'Personal', 'dk.m.archive': 'Archive', 'dk.m.mobile': 'Mobile', 'dk.m.skills': 'Skills', 'dk.m.commits': 'Commits', 'dk.m.code': 'Code', 'dk.m.contact': 'Contact', 'dk.sections': 'Sections',
       'dk.sort': 'Sort by platform', 'dk.clean': 'Clean up', 'dk.pile': 'Pile up', 'dk.kick': 'Full Stack Developer · São Paulo, Brazil',
-      'dk.intro': 'I build ERPs, APIs, mobile apps and 3D in the browser. Since June 2024 I lead development of the corporate systems at Flexaseal Brasil. Open to relocating to Europe, Australia and North America.',
+      'dk.intro': 'I build ERPs, APIs, mobile apps and 3D in the browser. Since June 2024 I lead development of the corporate systems at Flexaseal Brasil. Open to new challenges in Europe, Australia and North America.',
       'dk.stat': '{c} commits · {d} active days · {p} projects', 'dk.hintM': 'Drag and throw the files.<br>Sort them by platform in the menu bar.', 'dk.hintT': 'Tap to open · hold to drag',
       'dk.files': 'Project files', 'dk.open': 'Open {x}', 'dk.goto': '{x}: go to section', 'dk.docs': 'Documents', 'dk.dock': 'Dock',
       'dk.dock.finder': 'Finder: archive', 'dk.dock.notes': 'Notes: CV', 'dk.dock.term': 'Terminal: commits', 'dk.dock.skills': 'Settings: skills', 'dk.dock.mail': 'Mail',
       'dk.close': 'Close window', 'dk.t.show': 'Showcase', 'dk.d.built': 'Built with', 'dk.d.links': 'Links', 'dk.d.gallery': 'Screens', 'dk.d.period': 'period', 'dk.d.nolink': 'No public link',
       'dk.d.conf': 'Confidential: no screenshots. The image is an illustration.',
-      'dk.cv.bar': 'Notes: CV', 'dk.cv.eye': 'Notes<br>CV summary', 'dk.cv.role': 'Full Stack Developer · São Paulo, Brazil · open to relocating to Europe, Australia and North America.',
+      'dk.cv.bar': 'Notes: CV', 'dk.cv.eye': 'Notes<br>CV summary', 'dk.cv.role': 'Full Stack Developer · São Paulo, Brazil · open to new challenges in Europe, Australia and North America.',
       'dk.cv.nowH': 'Now', 'dk.cv.now': 'Since June 2024, lead developer of the corporate systems at Flexaseal Brasil: ERP portal, REST API, mobile apps and websites.',
       'dk.cv.stackH': 'Main stack', 'dk.cv.filesH': 'Files', 'dk.cv.all': 'All skills →', 'dk.cv.pdf': 'Download CV (PDF)',
       'mf.label': 'Who I am',
-      'mf.text': 'Most portfolios list tools. I’d rather show what runs. Since June 2024 I have led development at <u>Flexaseal Brasil</u>: the ERP portal the company runs on, its REST API and its mobile apps, plus <u>a sister portal for R4Mi</u>. After hours I keep shipping: <u>a trip planner on its own domain</u>, browser games, a deal bot and a 3D office where <u>my AI agents work</u>. I’m in São Paulo and <u>ready to relocate to Europe, Australia and North America.</u>',
+      'mf.text': 'Most portfolios list tools. I’d rather show what runs. Since June 2024 I have led development at <u>Flexaseal Brasil</u>: the ERP portal the company runs on, its REST API and its mobile apps, plus <u>a sister portal for R4Mi</u>. After hours I keep shipping: <u>a trip planner on its own domain</u>, browser games, a deal bot and a 3D office where <u>my AI agents work</u>. I’m in São Paulo and <u>open to new challenges in Europe, Australia and North America.</u>',
       'id.aria': 'Profile card', 'id.name': 'Name', 'id.role': 'Role', 'id.roleV': 'Full Stack Developer', 'id.base': 'Base', 'id.baseV': 'São Paulo, Brazil', 'id.next': 'Next', 'id.nextV': 'Europe, Australia and North America', 'id.speaks': 'Speaks',
-      'w.label': 'Chapter 02: Highlights', 'w.h2': 'Things I built<br>and shipped.', 'w.note': '{n} highlights, from the day job to side projects. The full catalog, by platform, comes next.',
+      'w.label': 'Chapter 02: Day job', 'w.h2': 'What I build at<br>Flexaseal and R4Mi.', 'w.note': '{n} systems from the companies I work for today. My own projects are in the next chapter.',
       'pl.web': 'Web', 'pl.web+mobile': 'Web + mobile', 'pl.mobile': 'Mobile', 'pl.api': 'API', 'pl.tool/automation': 'Tools & automation', 'pl.desktop': 'Desktop',
       'tp.empresa': 'Day job', 'tp.cliente': 'Client work', 'tp.pessoal': 'Personal', 'tp.estudo': 'Study',
       'b.conf': 'Confidential', 'b.hl': 'Highlight',
       'lk.local': 'Runs locally, no public demo', 'lk.private': 'Private repository', 'lk.repo': 'Code on GitHub', 'lk.own': 'Own domain',
       'm.commit': 'commit', 'm.commits': 'commits', 'm.lines': 'lines', 'm.files': 'files',
-      'c.label': 'Chapter 03: Web', 'c.h2': 'Every project,<br>by platform.', 'c.note': '{w} of {t} projects run in the browser. Filter by platform. The mobile apps also get their own chapter next.',
+      'o.label': 'Chapter 03: Personal projects', 'o.h2': 'After hours,<br>these are mine.', 'o.note': 'Built on my own time, outside Flexaseal and R4Mi: my products first, then freelance work and other projects.', 'o.more': 'Freelance and other projects',
+      'c.label': 'Chapter 04: Web', 'c.h2': 'Every project,<br>by platform.', 'c.note': '{w} of {t} projects run in the browser. Filter by platform. The mobile apps also get their own chapter next.',
       'c.filter': 'Filter by platform', 'c.all': 'All', 'c.archive': 'Archive', 'c.showing': 'Showing {n} of {t} projects',
-      'mb.label': 'Chapter 04: Mobile', 'mb.h2': 'In your<br>pocket.', 'mb.sub': 'iOS and Android apps built with Expo and React Native, from industrial field work to trip planning.',
-      'sk.label': 'Chapter 05: Skills', 'sk.h2': 'Every stack,<br>counted.', 'sk.note': '{n} technologies from {t} projects, grouped by area. The number shows how many projects use each one.', 'sk.speak': 'Languages I speak',
+      'mb.label': 'Chapter 05: Mobile', 'mb.h2': 'In your<br>pocket.', 'mb.sub': 'iOS and Android apps built with Expo and React Native, from industrial field work to trip planning.',
+      'sk.label': 'Chapter 06: Skills', 'sk.h2': 'Every stack,<br>counted.', 'sk.note': '{n} technologies from {t} projects, grouped by area. The number shows how many projects use each one.', 'sk.speak': 'Languages I speak',
       'cat.linguagens': 'Languages', 'cat.front-end web': 'Web front end', 'cat.mobile': 'Mobile', 'cat.back-end': 'Back end', 'cat.banco': 'Databases', 'cat.infra/deploy': 'Infra & deploy', 'cat.IA': 'AI', 'cat.3D/gráficos': '3D, maps & charts', 'cat.testes': 'Testing', 'cat.ferramentas': 'Tooling',
       'lv.nativo': 'Native', 'lv.intermediário': 'Intermediate', 'lv.básico': 'Basic',
       'ln.Português': 'Portuguese', 'ln.Espanhol': 'Spanish', 'ln.Inglês': 'English',
-      'ai.label': 'Chapter 06: How I work with AI', 'ai.h2': 'Agents type.<br>I decide.', 'ai.sub': 'AI writes a lot of my code. The plan, the review and the result stay mine.',
+      'ai.label': 'Chapter 07: How I work with AI', 'ai.h2': 'Agents type.<br>I decide.', 'ai.sub': 'I work with dozens of AI agents, each with its own job: planning, coding, testing, reviewing and checking security. Together they make sure every piece of code ships complete. The plan and the final call are mine.',
       'ai.w1': 'Plan', 'ai.w2': 'Delegate', 'ai.w3': 'Verify', 'ai.w4': 'Observe',
       'ai.t1': 'Plan before code', 'ai.p1': 'Every big change starts as a written plan, and the plan goes through a devil’s-advocate review agent before anything runs.',
       'ai.t2': 'A team of agents', 'ai.p2': 'Claude Code agents, skills and rules from one private library, shared by every repository I work on.',
       'ai.t3': 'Verify, then say done', 'ai.p3': 'A headless browser loads the result first: zero console errors, screenshots at desktop and phone width, then a review.',
       'ai.t4': 'Watch them work', 'ai.p4': 'Michel Code House shows every agent live, in a 3D office with one room per repository.',
-      'cm.label': 'Chapter 07: Commits', 'cm.note': 'My own commits in {p} projects, month by month. Merges and automated commits excluded. The counter starts at the {b} commits made before October 2024.',
+      'cm.label': 'Chapter 08: Commits', 'cm.note': 'My own commits in {p} projects, month by month. Merges and automated commits excluded. The counter starts at the {b} commits made before October 2024.',
       'cm.month': '{m} · {n} this month', 'cm.all': '{a} to {b} · {n} months', 'cm.aria': 'Monthly commits from {a} to {b}: {t} in total, peak of {p} in {pm}.',
-      'cd.label': 'Chapter 08: Code', 'cd.added': 'lines added', 'cd.removed': 'lines removed', 'cd.files': 'files touched', 'cd.days': 'active days', 'cd.commits': 'commits', 'cd.big': 'Biggest commit', 'cd.withc': 'projects with my commits',
+      'cd.label': 'Chapter 09: Code', 'cd.added': 'lines added', 'cd.removed': 'lines removed', 'cd.files': 'files touched', 'cd.days': 'active days', 'cd.commits': 'commits', 'cd.big': 'Biggest commit', 'cd.withc': 'projects with my commits',
       'cd.note': 'Counted with git numstat. Lockfiles, build output, generated data and binaries excluded.', 'cd.aria': 'Lines added and removed per month, from {a} to {b}.',
       'bd.label': 'Lines by project', 'bd.h': 'Where the code went.', 'bd.lang': 'Languages, by lines added', 'bd.langh': 'What it’s written in.', 'bd.more': '+{n} more',
-      'ct.label': 'Chapter 09: Contact', 'ct.h2': 'Hiring in Europe, Australia and North America? The door is open.', 'ct.cvV': 'Open the PDF', 'ct.cv': 'CV', 'ct.phone': 'Phone', 'ct.write': 'Write to me',
-      'ct.tz': 'São Paulo, Brazil · UTC−3', 'ct.foot': 'Full stack developer · São Paulo', 'ct.bye': 'LET’S BUILD', 'ct.seal': 'OPEN TO RELOCATE · EUROPE · AUSTRALIA · NORTH AMERICA ·',
+      'ct.label': 'Chapter 10: Contact', 'ct.h2': 'Open to new challenges in Europe, Australia and North America.', 'ct.cvV': 'Open the PDF', 'ct.cv': 'CV', 'ct.phone': 'Phone', 'ct.write': 'Write to me',
+      'ct.tz': 'São Paulo, Brazil · UTC−3', 'ct.foot': 'Full stack developer · São Paulo', 'ct.bye': 'LET’S BUILD', 'ct.seal': 'OPEN TO NEW CHALLENGES · EUROPE · AUSTRALIA · NORTH AMERICA ·',
       'x.Outros': 'Others', 'x.Texto': 'Plain text', 'x.Geração de imagem por IA': 'AI image generation'
     },
     pt: {
       'doc.title': 'Michel Modesto, Desenvolvedor Full Stack',
-      'doc.desc': 'Michel Modesto, desenvolvedor full stack em São Paulo, aberto a mudar para a Europa, Austrália e América do Norte. Um portfólio em nove capítulos.',
-      'nav.who': 'Quem', 'nav.work': 'Projetos', 'nav.web': 'Web', 'nav.mobile': 'Mobile', 'nav.skills': 'Skills', 'nav.ai': 'IA', 'nav.code': 'Código', 'nav.contact': 'Contato',
+      'doc.desc': 'Michel Modesto, desenvolvedor full stack em São Paulo, aberto a novos desafios na Europa, Austrália e América do Norte. Um portfólio em dez capítulos.',
+      'nav.who': 'Quem', 'nav.work': 'Trabalho', 'nav.own': 'Pessoais', 'nav.web': 'Web', 'nav.mobile': 'Mobile', 'nav.skills': 'Skills', 'nav.ai': 'IA', 'nav.code': 'Código', 'nav.contact': 'Contato',
       'nav.cta': 'Fale comigo', 'nav.brand': 'Desenvolvedor full stack.<br>São Paulo, Brasil.<br>Aberto a mudança.', 'nav.aria': 'Capítulos', 'nav.lang': 'Idioma', 'nav.home': 'Michel Modesto, voltar ao topo',
-      'dk.m.work': 'Trabalhos', 'dk.m.archive': 'Arquivo', 'dk.m.mobile': 'Mobile', 'dk.m.skills': 'Habilidades', 'dk.m.commits': 'Commits', 'dk.m.code': 'Código', 'dk.m.contact': 'Contato', 'dk.sections': 'Seções',
+      'dk.m.work': 'Trabalho', 'dk.m.own': 'Pessoais', 'dk.m.archive': 'Arquivo', 'dk.m.mobile': 'Mobile', 'dk.m.skills': 'Habilidades', 'dk.m.commits': 'Commits', 'dk.m.code': 'Código', 'dk.m.contact': 'Contato', 'dk.sections': 'Seções',
       'dk.sort': 'Agrupar por plataforma', 'dk.clean': 'Organizar', 'dk.pile': 'Empilhar', 'dk.kick': 'Desenvolvedor Full Stack · São Paulo, Brasil',
-      'dk.intro': 'Construo ERPs, APIs, apps mobile e 3D no navegador. Desde junho de 2024 lidero o desenvolvimento dos sistemas corporativos da Flexaseal Brasil. Aberto a me mudar para Europa, Austrália e América do Norte.',
+      'dk.intro': 'Construo ERPs, APIs, apps mobile e 3D no navegador. Desde junho de 2024 lidero o desenvolvimento dos sistemas corporativos da Flexaseal Brasil. Aberto a novos desafios na Europa, Austrália e América do Norte.',
       'dk.stat': '{c} commits · {d} dias ativos · {p} projetos', 'dk.hintM': 'Arraste e arremesse os arquivos.<br>Agrupe por plataforma na barra de menu.', 'dk.hintT': 'Toque para abrir · segure para arrastar',
       'dk.files': 'Arquivos de projetos', 'dk.open': 'Abrir {x}', 'dk.goto': '{x}: ir para a seção', 'dk.docs': 'Documentos', 'dk.dock': 'Dock',
       'dk.dock.finder': 'Finder: arquivo', 'dk.dock.notes': 'Notas: CV', 'dk.dock.term': 'Terminal: commits', 'dk.dock.skills': 'Ajustes: habilidades', 'dk.dock.mail': 'Mail',
       'dk.close': 'Fechar janela', 'dk.t.show': 'Vitrine', 'dk.d.built': 'Feito com', 'dk.d.links': 'Links', 'dk.d.gallery': 'Telas', 'dk.d.period': 'período', 'dk.d.nolink': 'Sem link público',
       'dk.d.conf': 'Confidencial: sem prints. A imagem é uma ilustração.',
-      'dk.cv.bar': 'Notas: CV', 'dk.cv.eye': 'Notas<br>Resumo do CV', 'dk.cv.role': 'Desenvolvedor Full Stack · São Paulo, Brasil · aberto a me mudar para Europa, Austrália e América do Norte.',
+      'dk.cv.bar': 'Notas: CV', 'dk.cv.eye': 'Notas<br>Resumo do CV', 'dk.cv.role': 'Desenvolvedor Full Stack · São Paulo, Brasil · aberto a novos desafios na Europa, Austrália e América do Norte.',
       'dk.cv.nowH': 'Agora', 'dk.cv.now': 'Desde junho de 2024, desenvolvedor líder dos sistemas corporativos da Flexaseal Brasil: portal ERP, API REST, apps mobile e sites.',
       'dk.cv.stackH': 'Stack principal', 'dk.cv.filesH': 'Arquivos', 'dk.cv.all': 'Todas as habilidades →', 'dk.cv.pdf': 'Baixar CV (PDF)',
       'mf.label': 'Quem sou',
-      'mf.text': 'A maioria dos portfólios lista ferramentas. Prefiro mostrar o que está rodando. Desde junho de 2024 lidero o desenvolvimento na <u>Flexaseal Brasil</u>: o portal ERP em que a empresa roda, a API REST e os apps mobile, além de <u>um portal irmão para a R4Mi</u>. Fora do expediente sigo entregando: <u>um planejador de viagens com domínio próprio</u>, jogos de navegador, um bot de ofertas e um escritório 3D onde <u>meus agentes de IA trabalham</u>. Estou em São Paulo e <u>pronto para me mudar para a Europa, Austrália e América do Norte.</u>',
+      'mf.text': 'A maioria dos portfólios lista ferramentas. Prefiro mostrar o que está rodando. Desde junho de 2024 lidero o desenvolvimento na <u>Flexaseal Brasil</u>: o portal ERP em que a empresa roda, a API REST e os apps mobile, além de <u>um portal irmão para a R4Mi</u>. Fora do expediente sigo entregando: <u>um planejador de viagens com domínio próprio</u>, jogos de navegador, um bot de ofertas e um escritório 3D onde <u>meus agentes de IA trabalham</u>. Estou em São Paulo e <u>aberto a novos desafios na Europa, Austrália e América do Norte.</u>',
       'id.aria': 'Cartão de perfil', 'id.name': 'Nome', 'id.role': 'Função', 'id.roleV': 'Desenvolvedor Full Stack', 'id.base': 'Base', 'id.baseV': 'São Paulo, Brasil', 'id.next': 'Próximo', 'id.nextV': 'Europa, Austrália e América do Norte', 'id.speaks': 'Idiomas',
-      'w.label': 'Capítulo 02: Destaques', 'w.h2': 'Coisas que construí<br>e coloquei no ar.', 'w.note': '{n} destaques, do trabalho na empresa aos projetos pessoais. O catálogo completo, por plataforma, vem em seguida.',
+      'w.label': 'Capítulo 02: Trabalho', 'w.h2': 'O que construo na<br>Flexaseal e na R4Mi.', 'w.note': '{n} sistemas das empresas onde trabalho hoje. Os meus projetos estão no próximo capítulo.',
       'pl.web': 'Web', 'pl.web+mobile': 'Web + mobile', 'pl.mobile': 'Mobile', 'pl.api': 'API', 'pl.tool/automation': 'Ferramentas e automação', 'pl.desktop': 'Desktop',
       'tp.empresa': 'Empresa', 'tp.cliente': 'Cliente', 'tp.pessoal': 'Pessoal', 'tp.estudo': 'Estudo',
       'b.conf': 'Confidencial', 'b.hl': 'Destaque',
       'lk.local': 'Roda local, sem demo pública', 'lk.private': 'Repositório privado', 'lk.repo': 'Código no GitHub', 'lk.own': 'Domínio próprio',
       'm.commit': 'commit', 'm.commits': 'commits', 'm.lines': 'linhas', 'm.files': 'arquivos',
-      'c.label': 'Capítulo 03: Web', 'c.h2': 'Todos os projetos,<br>por plataforma.', 'c.note': '{w} de {t} projetos rodam no navegador. Filtre por plataforma. Os apps mobile também ganham um capítulo próprio logo depois.',
+      'o.label': 'Capítulo 03: Projetos pessoais', 'o.h2': 'Fora do expediente,<br>estes são meus.', 'o.note': 'Feitos no meu tempo, fora da Flexaseal e da R4Mi: primeiro os meus produtos, depois freelas e outros projetos.', 'o.more': 'Freelas e outros projetos',
+      'c.label': 'Capítulo 04: Web', 'c.h2': 'Todos os projetos,<br>por plataforma.', 'c.note': '{w} de {t} projetos rodam no navegador. Filtre por plataforma. Os apps mobile também ganham um capítulo próprio logo depois.',
       'c.filter': 'Filtrar por plataforma', 'c.all': 'Todos', 'c.archive': 'Arquivo', 'c.showing': 'Mostrando {n} de {t} projetos',
-      'mb.label': 'Capítulo 04: Mobile', 'mb.h2': 'No seu<br>bolso.', 'mb.sub': 'Apps para iOS e Android com Expo e React Native, do trabalho de campo na indústria ao planejamento de viagens.',
-      'sk.label': 'Capítulo 05: Skills', 'sk.h2': 'Cada stack,<br>contada.', 'sk.note': '{n} tecnologias em {t} projetos, agrupadas por área. O número mostra em quantos projetos cada uma aparece.', 'sk.speak': 'Idiomas que falo',
+      'mb.label': 'Capítulo 05: Mobile', 'mb.h2': 'No seu<br>bolso.', 'mb.sub': 'Apps para iOS e Android com Expo e React Native, do trabalho de campo na indústria ao planejamento de viagens.',
+      'sk.label': 'Capítulo 06: Skills', 'sk.h2': 'Cada stack,<br>contada.', 'sk.note': '{n} tecnologias em {t} projetos, agrupadas por área. O número mostra em quantos projetos cada uma aparece.', 'sk.speak': 'Idiomas que falo',
       'cat.linguagens': 'Linguagens', 'cat.front-end web': 'Front-end web', 'cat.mobile': 'Mobile', 'cat.back-end': 'Back-end', 'cat.banco': 'Bancos de dados', 'cat.infra/deploy': 'Infra e deploy', 'cat.IA': 'IA', 'cat.3D/gráficos': '3D, mapas e gráficos', 'cat.testes': 'Testes', 'cat.ferramentas': 'Ferramentas',
       'lv.nativo': 'Nativo', 'lv.intermediário': 'Intermediário', 'lv.básico': 'Básico',
       'ln.Português': 'Português', 'ln.Espanhol': 'Espanhol', 'ln.Inglês': 'Inglês',
-      'ai.label': 'Capítulo 06: Como trabalho com IA', 'ai.h2': 'Os agentes digitam.<br>Eu decido.', 'ai.sub': 'A IA escreve boa parte do meu código. O plano, a revisão e o resultado continuam meus.',
+      'ai.label': 'Capítulo 07: Como trabalho com IA', 'ai.h2': 'Os agentes digitam.<br>Eu decido.', 'ai.sub': 'Uso dezenas de agentes de IA, cada um com a sua função: planejar, programar, testar, revisar e checar a segurança. Juntos, eles deixam cada código completo. O plano e a decisão final são meus.',
       'ai.w1': 'Planejar', 'ai.w2': 'Delegar', 'ai.w3': 'Verificar', 'ai.w4': 'Observar',
       'ai.t1': 'Plano antes do código', 'ai.p1': 'Toda mudança grande começa como um plano escrito, e o plano passa por um agente revisor, advogado do diabo, antes de qualquer execução.',
       'ai.t2': 'Uma equipe de agentes', 'ai.p2': 'Agentes, skills e regras do Claude Code numa biblioteca privada, usada por todos os meus repositórios.',
       'ai.t3': 'Verificar, depois dizer pronto', 'ai.p3': 'Um navegador headless carrega o resultado primeiro: zero erro de console, screenshots em desktop e celular, depois a revisão.',
       'ai.t4': 'Ver os agentes trabalhando', 'ai.p4': 'O Michel Code House mostra cada agente ao vivo, num escritório 3D com uma sala por repositório.',
-      'cm.label': 'Capítulo 07: Commits', 'cm.note': 'Meus commits em {p} projetos, mês a mês. Sem merges e sem commits automáticos. O contador começa nos {b} commits anteriores a outubro de 2024.',
+      'cm.label': 'Capítulo 08: Commits', 'cm.note': 'Meus commits em {p} projetos, mês a mês. Sem merges e sem commits automáticos. O contador começa nos {b} commits anteriores a outubro de 2024.',
       'cm.month': '{m} · {n} neste mês', 'cm.all': '{a} a {b} · {n} meses', 'cm.aria': 'Commits por mês de {a} a {b}: {t} no total, pico de {p} em {pm}.',
-      'cd.label': 'Capítulo 08: Código', 'cd.added': 'linhas adicionadas', 'cd.removed': 'linhas removidas', 'cd.files': 'arquivos tocados', 'cd.days': 'dias ativos', 'cd.commits': 'commits', 'cd.big': 'Maior commit', 'cd.withc': 'projetos com commits meus',
+      'cd.label': 'Capítulo 09: Código', 'cd.added': 'linhas adicionadas', 'cd.removed': 'linhas removidas', 'cd.files': 'arquivos tocados', 'cd.days': 'dias ativos', 'cd.commits': 'commits', 'cd.big': 'Maior commit', 'cd.withc': 'projetos com commits meus',
       'cd.note': 'Contado com git numstat. Sem lockfiles, saída de build, dados gerados e binários.', 'cd.aria': 'Linhas adicionadas e removidas por mês, de {a} a {b}.',
       'bd.label': 'Linhas por projeto', 'bd.h': 'Para onde foi o código.', 'bd.lang': 'Linguagens, por linhas adicionadas', 'bd.langh': 'Em que está escrito.', 'bd.more': '+{n} outras',
-      'ct.label': 'Capítulo 09: Contato', 'ct.h2': 'Contratando na Europa, Austrália e América do Norte? A porta está aberta.', 'ct.cvV': 'Abrir o PDF', 'ct.cv': 'CV', 'ct.phone': 'Telefone', 'ct.write': 'Escreva para mim',
-      'ct.tz': 'São Paulo, Brasil · UTC−3', 'ct.foot': 'Desenvolvedor full stack · São Paulo', 'ct.bye': 'VAMOS CRIAR', 'ct.seal': 'ABERTO A MUDANÇA · EUROPA · AUSTRÁLIA · AMÉRICA DO NORTE ·'
+      'ct.label': 'Capítulo 10: Contato', 'ct.h2': 'Aberto a novos desafios na Europa, Austrália e América do Norte.', 'ct.cvV': 'Abrir o PDF', 'ct.cv': 'CV', 'ct.phone': 'Telefone', 'ct.write': 'Escreva para mim',
+      'ct.tz': 'São Paulo, Brasil · UTC−3', 'ct.foot': 'Desenvolvedor full stack · São Paulo', 'ct.bye': 'VAMOS CRIAR', 'ct.seal': 'ABERTO A NOVOS DESAFIOS · EUROPA · AUSTRÁLIA · AMÉRICA DO NORTE ·'
     },
     es: {
       'doc.title': 'Michel Modesto, Desarrollador Full Stack',
-      'doc.desc': 'Michel Modesto, desarrollador full stack en São Paulo, dispuesto a mudarse a Europa, Australia y Norteamérica. Un portafolio en nueve capítulos.',
-      'nav.who': 'Quién', 'nav.work': 'Proyectos', 'nav.web': 'Web', 'nav.mobile': 'Móvil', 'nav.skills': 'Skills', 'nav.ai': 'IA', 'nav.code': 'Código', 'nav.contact': 'Contacto',
+      'doc.desc': 'Michel Modesto, desarrollador full stack en São Paulo, abierto a nuevos desafíos en Europa, Australia y Norteamérica. Un portafolio en diez capítulos.',
+      'nav.who': 'Quién', 'nav.work': 'Trabajo', 'nav.own': 'Personales', 'nav.web': 'Web', 'nav.mobile': 'Móvil', 'nav.skills': 'Skills', 'nav.ai': 'IA', 'nav.code': 'Código', 'nav.contact': 'Contacto',
       'nav.cta': 'Escríbeme', 'nav.brand': 'Desarrollador full stack.<br>São Paulo, Brasil.<br>Dispuesto a mudarme.', 'nav.aria': 'Capítulos', 'nav.lang': 'Idioma', 'nav.home': 'Michel Modesto, volver arriba',
-      'dk.m.work': 'Proyectos', 'dk.m.archive': 'Archivo', 'dk.m.mobile': 'Móvil', 'dk.m.skills': 'Habilidades', 'dk.m.commits': 'Commits', 'dk.m.code': 'Código', 'dk.m.contact': 'Contacto', 'dk.sections': 'Secciones',
+      'dk.m.work': 'Trabajo', 'dk.m.own': 'Personales', 'dk.m.archive': 'Archivo', 'dk.m.mobile': 'Móvil', 'dk.m.skills': 'Habilidades', 'dk.m.commits': 'Commits', 'dk.m.code': 'Código', 'dk.m.contact': 'Contacto', 'dk.sections': 'Secciones',
       'dk.sort': 'Agrupar por plataforma', 'dk.clean': 'Ordenar', 'dk.pile': 'Apilar', 'dk.kick': 'Desarrollador Full Stack · São Paulo, Brasil',
-      'dk.intro': 'Construyo ERPs, APIs, apps móviles y 3D en el navegador. Desde junio de 2024 lidero el desarrollo de los sistemas corporativos de Flexaseal Brasil. Abierto a mudarme a Europa, Australia y Norteamérica.',
+      'dk.intro': 'Construyo ERPs, APIs, apps móviles y 3D en el navegador. Desde junio de 2024 lidero el desarrollo de los sistemas corporativos de Flexaseal Brasil. Abierto a nuevos desafíos en Europa, Australia y Norteamérica.',
       'dk.stat': '{c} commits · {d} días activos · {p} proyectos', 'dk.hintM': 'Arrastra y lanza los archivos.<br>Agrúpalos por plataforma en la barra de menú.', 'dk.hintT': 'Toca para abrir · mantén pulsado para arrastrar',
       'dk.files': 'Archivos de proyectos', 'dk.open': 'Abrir {x}', 'dk.goto': '{x}: ir a la sección', 'dk.docs': 'Documentos', 'dk.dock': 'Dock',
       'dk.dock.finder': 'Finder: archivo', 'dk.dock.notes': 'Notas: CV', 'dk.dock.term': 'Terminal: commits', 'dk.dock.skills': 'Ajustes: habilidades', 'dk.dock.mail': 'Correo',
       'dk.close': 'Cerrar ventana', 'dk.t.show': 'Vitrina', 'dk.d.built': 'Hecho con', 'dk.d.links': 'Enlaces', 'dk.d.gallery': 'Pantallas', 'dk.d.period': 'período', 'dk.d.nolink': 'Sin enlace público',
       'dk.d.conf': 'Confidencial: sin capturas. La imagen es una ilustración.',
-      'dk.cv.bar': 'Notas: CV', 'dk.cv.eye': 'Notas<br>Resumen del CV', 'dk.cv.role': 'Desarrollador Full Stack · São Paulo, Brasil · abierto a mudarme a Europa, Australia y Norteamérica.',
+      'dk.cv.bar': 'Notas: CV', 'dk.cv.eye': 'Notas<br>Resumen del CV', 'dk.cv.role': 'Desarrollador Full Stack · São Paulo, Brasil · abierto a nuevos desafíos en Europa, Australia y Norteamérica.',
       'dk.cv.nowH': 'Ahora', 'dk.cv.now': 'Desde junio de 2024, desarrollador líder de los sistemas corporativos de Flexaseal Brasil: portal ERP, API REST, apps móviles y sitios web.',
       'dk.cv.stackH': 'Stack principal', 'dk.cv.filesH': 'Archivos', 'dk.cv.all': 'Todas las habilidades →', 'dk.cv.pdf': 'Descargar CV (PDF)',
       'mf.label': 'Quién soy',
-      'mf.text': 'La mayoría de los portafolios enumera herramientas. Prefiero mostrar lo que funciona. Desde junio de 2024 lidero el desarrollo en <u>Flexaseal Brasil</u>: el portal ERP con el que opera la empresa, su API REST y sus apps móviles, además de <u>un portal hermano para R4Mi</u>. Fuera del horario sigo publicando: <u>un planificador de viajes con dominio propio</u>, juegos de navegador, un bot de ofertas y una oficina 3D donde <u>trabajan mis agentes de IA</u>. Estoy en São Paulo y <u>listo para mudarme a Europa, Australia y Norteamérica.</u>',
+      'mf.text': 'La mayoría de los portafolios enumera herramientas. Prefiero mostrar lo que funciona. Desde junio de 2024 lidero el desarrollo en <u>Flexaseal Brasil</u>: el portal ERP con el que opera la empresa, su API REST y sus apps móviles, además de <u>un portal hermano para R4Mi</u>. Fuera del horario sigo publicando: <u>un planificador de viajes con dominio propio</u>, juegos de navegador, un bot de ofertas y una oficina 3D donde <u>trabajan mis agentes de IA</u>. Estoy en São Paulo y <u>abierto a nuevos desafíos en Europa, Australia y Norteamérica.</u>',
       'id.aria': 'Tarjeta de perfil', 'id.name': 'Nombre', 'id.role': 'Rol', 'id.roleV': 'Desarrollador Full Stack', 'id.base': 'Base', 'id.baseV': 'São Paulo, Brasil', 'id.next': 'Próximo', 'id.nextV': 'Europa, Australia y Norteamérica', 'id.speaks': 'Idiomas',
-      'w.label': 'Capítulo 02: Destacados', 'w.h2': 'Cosas que construí<br>y publiqué.', 'w.note': '{n} destacados, del trabajo en la empresa a proyectos personales. A continuación, el catálogo completo por plataforma.',
+      'w.label': 'Capítulo 02: Trabajo', 'w.h2': 'Lo que construyo en<br>Flexaseal y R4Mi.', 'w.note': '{n} sistemas de las empresas donde trabajo hoy. Mis propios proyectos están en el capítulo siguiente.',
       'pl.web': 'Web', 'pl.web+mobile': 'Web + móvil', 'pl.mobile': 'Móvil', 'pl.api': 'API', 'pl.tool/automation': 'Herramientas y automatización', 'pl.desktop': 'Escritorio',
       'tp.empresa': 'Empresa', 'tp.cliente': 'Cliente', 'tp.pessoal': 'Personal', 'tp.estudo': 'Estudio',
       'b.conf': 'Confidencial', 'b.hl': 'Destacado',
       'lk.local': 'Corre en local, sin demo pública', 'lk.private': 'Repositorio privado', 'lk.repo': 'Código en GitHub', 'lk.own': 'Dominio propio',
       'm.commit': 'commit', 'm.commits': 'commits', 'm.lines': 'líneas', 'm.files': 'archivos',
-      'c.label': 'Capítulo 03: Web', 'c.h2': 'Todos los proyectos,<br>por plataforma.', 'c.note': '{w} de {t} proyectos funcionan en el navegador. Filtra por plataforma. Las apps móviles también tienen su propio capítulo a continuación.',
+      'o.label': 'Capítulo 03: Proyectos personales', 'o.h2': 'Fuera del horario,<br>estos son míos.', 'o.note': 'Hechos en mi tiempo, fuera de Flexaseal y R4Mi: primero mis productos, después trabajos freelance y otros proyectos.', 'o.more': 'Freelance y otros proyectos',
+      'c.label': 'Capítulo 04: Web', 'c.h2': 'Todos los proyectos,<br>por plataforma.', 'c.note': '{w} de {t} proyectos funcionan en el navegador. Filtra por plataforma. Las apps móviles también tienen su propio capítulo a continuación.',
       'c.filter': 'Filtrar por plataforma', 'c.all': 'Todos', 'c.archive': 'Archivo', 'c.showing': 'Mostrando {n} de {t} proyectos',
-      'mb.label': 'Capítulo 04: Móvil', 'mb.h2': 'En tu<br>bolsillo.', 'mb.sub': 'Apps para iOS y Android con Expo y React Native, del trabajo de campo en la industria a la planificación de viajes.',
-      'sk.label': 'Capítulo 05: Skills', 'sk.h2': 'Cada stack,<br>contado.', 'sk.note': '{n} tecnologías en {t} proyectos, agrupadas por área. El número indica en cuántos proyectos aparece cada una.', 'sk.speak': 'Idiomas que hablo',
+      'mb.label': 'Capítulo 05: Móvil', 'mb.h2': 'En tu<br>bolsillo.', 'mb.sub': 'Apps para iOS y Android con Expo y React Native, del trabajo de campo en la industria a la planificación de viajes.',
+      'sk.label': 'Capítulo 06: Skills', 'sk.h2': 'Cada stack,<br>contado.', 'sk.note': '{n} tecnologías en {t} proyectos, agrupadas por área. El número indica en cuántos proyectos aparece cada una.', 'sk.speak': 'Idiomas que hablo',
       'cat.linguagens': 'Lenguajes', 'cat.front-end web': 'Front-end web', 'cat.mobile': 'Móvil', 'cat.back-end': 'Back-end', 'cat.banco': 'Bases de datos', 'cat.infra/deploy': 'Infra y deploy', 'cat.IA': 'IA', 'cat.3D/gráficos': '3D, mapas y gráficos', 'cat.testes': 'Pruebas', 'cat.ferramentas': 'Herramientas',
       'lv.nativo': 'Nativo', 'lv.intermediário': 'Intermedio', 'lv.básico': 'Básico',
       'ln.Português': 'Portugués', 'ln.Espanhol': 'Español', 'ln.Inglês': 'Inglés',
-      'ai.label': 'Capítulo 06: Cómo trabajo con IA', 'ai.h2': 'Los agentes escriben.<br>Yo decido.', 'ai.sub': 'La IA escribe gran parte de mi código. El plan, la revisión y el resultado siguen siendo míos.',
+      'ai.label': 'Capítulo 07: Cómo trabajo con IA', 'ai.h2': 'Los agentes escriben.<br>Yo decido.', 'ai.sub': 'Uso decenas de agentes de IA, cada uno con su función: planificar, programar, probar, revisar y comprobar la seguridad. Juntos dejan cada código completo. El plan y la decisión final son míos.',
       'ai.w1': 'Planificar', 'ai.w2': 'Delegar', 'ai.w3': 'Verificar', 'ai.w4': 'Observar',
       'ai.t1': 'Plan antes del código', 'ai.p1': 'Todo cambio grande empieza como un plan escrito, y el plan pasa por un agente revisor, abogado del diablo, antes de ejecutar nada.',
       'ai.t2': 'Un equipo de agentes', 'ai.p2': 'Agentes, skills y reglas de Claude Code en una biblioteca privada, compartida por todos mis repositorios.',
       'ai.t3': 'Verificar y luego decir listo', 'ai.p3': 'Un navegador headless carga primero el resultado: cero errores de consola, capturas en escritorio y móvil, y después la revisión.',
       'ai.t4': 'Verlos trabajar', 'ai.p4': 'Michel Code House muestra a cada agente en vivo, en una oficina 3D con una sala por repositorio.',
-      'cm.label': 'Capítulo 07: Commits', 'cm.note': 'Mis commits en {p} proyectos, mes a mes. Sin merges ni commits automáticos. El contador empieza en los {b} commits anteriores a octubre de 2024.',
+      'cm.label': 'Capítulo 08: Commits', 'cm.note': 'Mis commits en {p} proyectos, mes a mes. Sin merges ni commits automáticos. El contador empieza en los {b} commits anteriores a octubre de 2024.',
       'cm.month': '{m} · {n} este mes', 'cm.all': '{a} a {b} · {n} meses', 'cm.aria': 'Commits por mes de {a} a {b}: {t} en total, pico de {p} en {pm}.',
-      'cd.label': 'Capítulo 08: Código', 'cd.added': 'líneas añadidas', 'cd.removed': 'líneas eliminadas', 'cd.files': 'archivos modificados', 'cd.days': 'días activos', 'cd.commits': 'commits', 'cd.big': 'Mayor commit', 'cd.withc': 'proyectos con mis commits',
+      'cd.label': 'Capítulo 09: Código', 'cd.added': 'líneas añadidas', 'cd.removed': 'líneas eliminadas', 'cd.files': 'archivos modificados', 'cd.days': 'días activos', 'cd.commits': 'commits', 'cd.big': 'Mayor commit', 'cd.withc': 'proyectos con mis commits',
       'cd.note': 'Contado con git numstat. Sin lockfiles, salida de build, datos generados ni binarios.', 'cd.aria': 'Líneas añadidas y eliminadas por mes, de {a} a {b}.',
       'bd.label': 'Líneas por proyecto', 'bd.h': 'Adónde fue el código.', 'bd.lang': 'Lenguajes, por líneas añadidas', 'bd.langh': 'En qué está escrito.', 'bd.more': '+{n} más',
-      'ct.label': 'Capítulo 09: Contacto', 'ct.h2': '¿Contratas en Europa, Australia y Norteamérica? La puerta está abierta.', 'ct.cvV': 'Abrir el PDF', 'ct.cv': 'CV', 'ct.phone': 'Teléfono', 'ct.write': 'Escríbeme',
-      'ct.tz': 'São Paulo, Brasil · UTC−3', 'ct.foot': 'Desarrollador full stack · São Paulo', 'ct.bye': 'CONSTRUYAMOS', 'ct.seal': 'ABIERTO A MUDARME · EUROPA · AUSTRALIA · NORTEAMÉRICA ·',
+      'ct.label': 'Capítulo 10: Contacto', 'ct.h2': 'Abierto a nuevos desafíos en Europa, Australia y Norteamérica.', 'ct.cvV': 'Abrir el PDF', 'ct.cv': 'CV', 'ct.phone': 'Teléfono', 'ct.write': 'Escríbeme',
+      'ct.tz': 'São Paulo, Brasil · UTC−3', 'ct.foot': 'Desarrollador full stack · São Paulo', 'ct.bye': 'CONSTRUYAMOS', 'ct.seal': 'ABIERTO A NUEVOS DESAFÍOS · EUROPA · AUSTRALIA · NORTEAMÉRICA ·',
       'x.Outros': 'Otros', 'x.Geração de imagem por IA': 'Generación de imágenes con IA'
     }
   };
@@ -1011,19 +1038,20 @@ html.pinned #breakdown{margin-top:-100vh}
   // ---------- CH 02: highlights ----------
   const order = { highlight: 0, showcase: 1, archive: 2 };
   const HL = P.filter(p => p.destaque === 'highlight');
-  $('#wnote').dataset.v = JSON.stringify({ n: HL.length });
+  const WK = P.filter(p => p.tipo === 'empresa' && p.destaque !== 'archive');
+  $('#wnote').dataset.v = JSON.stringify({ n: WK.length });
   const shot = (p, lazy) => p.thumb ? `<div class="shot">${img(p.thumb, p.nome, lazy)}${p.thumb_mobile ? `<div class="ph">${img(p.thumb_mobile, p.nome + ' (mobile)', lazy)}</div>` : ''}</div>` : ill(p);
-  $('#hl').innerHTML = HL.map((p, i) => `<li class="item${i ? '' : ' on'}">
+  $('#hl').innerHTML = WK.map((p, i) => `<li class="item${i ? '' : ' on'}">
     <div class="top"><span class="n">${pad(i + 1)}</span><h3>${esc(p.nome)}</h3></div>
     <div class="ithumb">${thumb(p)}</div>
     <p data-r="${p.id}"></p>
     ${badges(p)}
     <div class="tags">${sortStack(p.stack).slice(0, 6).map(s => `<span>${esc(s)}</span>`).join('')}${p.stack.length > 6 ? `<span title="${esc(sortStack(p.stack).slice(6).join(', '))}">+${p.stack.length - 6}</span>` : ''}</div>
     ${meta(p)}${link(p)}</li>`).join('');
-  $('#fbox').insertAdjacentHTML('afterbegin', HL.map((p, i) => `<div class="vis${i ? '' : ' on'}">${shot(p, i > 0)}</div>`).join(''));
-  $('#segs').innerHTML = HL.map((_, i) => `<i${i ? '' : ' class="on"'}></i>`).join('');
+  $('#fbox').insertAdjacentHTML('afterbegin', WK.map((p, i) => `<div class="vis${i ? '' : ' on'}">${shot(p, i > 0)}</div>`).join(''));
+  $('#segs').innerHTML = WK.map((_, i) => `<i${i ? '' : ' class="on"'}></i>`).join('');
 
-  // ---------- CH 03: catalog grouped by platform, with a filter ----------
+  // ---------- CH 04: catalog grouped by platform, with a filter ----------
   const GORDER = ['web', 'web+mobile', 'mobile', 'api', 'tool/automation', 'desktop'];
   const card = p => `<article class="vcard${p.destaque === 'highlight' ? ' hl' : ''}">${thumb(p)}
     <header><h4>${esc(p.nome)}</h4>${when(p)}</header>
@@ -1032,6 +1060,12 @@ html.pinned #breakdown{margin-top:-100vh}
   const row = p => `<div class="row"><div class="mini">${p.thumb ? img(p.thumb, p.nome) : ill(p)}</div>
     <div><div class="nm">${esc(p.nome)} ${p.confidencial ? '<span class="badge or" data-t="b.conf"></span>' : ''}<span class="badge" data-t="tp.${p.tipo}"></span></div><p class="rs" data-r="${p.id}"></p></div>
     ${stackLine(p, 6) || '<div></div>'}<div>${meta(p)}${link(p)}</div></div>`;
+  // ---------- CH 03: personal projects (order picked by hand) ----------
+  const own = ids => ids.map(id => byId[id]).filter(Boolean);
+  $('#owngrid').innerHTML = own(['geoalmoco', 'planejador-viagens', 'michel-code-house', 'studoworldcup', 'planejador-elencos', 'guia-planejaviagem'])
+    .map(p => `<article class="own-p">${thumb(p)}<h3>${esc(p.nome)}</h3><p data-r="${p.id}"></p>${link(p)}</article>`).join('');
+  $('#ownrows').innerHTML = own(['miniparke', 'nickyfotografa', 'splend-closet', 'pathfinders', 'opsprimer']).map(row).join('');
+
   $('#groups').innerHTML = GORDER.map(pl => {
     const list = P.filter(p => p.plataforma === pl).sort((x, y) => order[x.destaque] - order[y.destaque]);
     if (!list.length) return '';
@@ -1055,7 +1089,7 @@ html.pinned #breakdown{margin-top:-100vh}
   }
   $('#tabs').addEventListener('click', e => { const bt = e.target.closest('button'); if (bt) setFilter(bt.dataset.f); });
 
-  // ---------- CH 04: mobile deck ----------
+  // ---------- CH 05: mobile deck ----------
   const MOB = P.filter(p => tok(p.plataforma).includes('mobile')).sort((x, y) => order[x.destaque] - order[y.destaque]);
   const phone = p => p.thumb_mobile ? `<div class="phone">${img(p.thumb_mobile, p.nome)}</div>`
     : p.thumb ? `<div class="th wide">${img(p.thumb, p.nome)}</div>` : ill(p);
@@ -1063,7 +1097,7 @@ html.pinned #breakdown{margin-top:-100vh}
     <div class="hd"><span>${pad(i + 1)}</span><h3>${esc(p.nome)}</h3></div><p data-r="${p.id}"></p>${badges(p)}${stackLine(p, 5)}${link(p)}</article>`).join('');
   $('#mtotal').textContent = pad(MOB.length);
 
-  // ---------- CH 05: skills ----------
+  // ---------- CH 06: skills ----------
   const maxN = Math.max(...Object.values(rank));
   const nTech = Object.values(K.categorias).reduce((s, l) => s + l.length, 0);
   $('#sknote').dataset.v = JSON.stringify({ n: nTech, t: K.total_projetos });
@@ -1072,7 +1106,7 @@ html.pinned #breakdown{margin-top:-100vh}
   const LVL = { 'nativo': 3, 'intermediário': 2, 'básico': 1 };
   $('#spk').innerHTML = K.idiomas.map(x => `<div class="spk"><strong data-t="ln.${esc(x.idioma)}"></strong><div class="mono" data-t="lv.${esc(x.nivel)}"></div><div class="segs" aria-hidden="true">${[1, 2, 3].map(j => `<i${j <= (LVL[x.nivel] || 0) ? ' class="on"' : ''}></i>`).join('')}</div></div>`).join('');
 
-  // ---------- CH 07: commits (pinned counter climbs month by month) ----------
+  // ---------- CH 08: commits (pinned counter climbs month by month) ----------
   const first = MONTHS[0].mes, last = MONTHS[MONTHS.length - 1].mes;
   const peakI = MONTHS.reduce((bi, m, i) => m.commits > MONTHS[bi].commits ? i : bi, 0);
   const MAXC = MONTHS[peakI].commits;
@@ -1100,7 +1134,7 @@ html.pinned #breakdown{margin-top:-100vh}
     cmonth.textContent = q >= 1 ? fill(t('cm.all'), { a: first, b: last, n: MONTHS.length }) : fill(t('cm.month'), { m: cur.mes, n: cur.commits });
   }
 
-  // ---------- CH 08: lines added / removed (mirrored chart) + tiles ----------
+  // ---------- CH 09: lines added / removed (mirrored chart) + tiles ----------
   const MAXA = Math.max(...MONTHS.map(m => m.linhas_adicionadas)), MAXR = Math.max(...MONTHS.map(m => m.linhas_removidas));
   const mchart = $('#mchart');
   mchart.style.gridTemplateRows = `${MAXA}fr ${MAXR}fr`;
@@ -1127,7 +1161,7 @@ html.pinned #breakdown{margin-top:-100vh}
     <div class="tile wide"><span class="mono" data-t="cd.big" style="margin:0 0 4px"></span><b>+<span data-n="${big.linhas_adicionadas}"></span> / −<span data-n="${big.linhas_removidas}"></span></b>
       <small>${esc(byId[big.projeto] ? byId[big.projeto].nome : big.projeto)} · <span data-d="${big.data}"></span> · <span data-n="${big.arquivos}"></span> <span data-t="m.files"></span></small></div>`;
 
-  // ---------- CH 08b: per project + languages ----------
+  // ---------- CH 09b: per project + languages ----------
   const PP = S.por_projeto.filter(x => x.commits > 0).sort((x, y) => y.linhas_adicionadas - x.linhas_adicionadas);
   const MAXP = PP[0].linhas_adicionadas;
   const pct = (v, m) => Math.max(.4, v / m * 100).toFixed(2) + '%';
@@ -1152,8 +1186,8 @@ html.pinned #breakdown{margin-top:-100vh}
     vis.forEach((el, j) => el.classList.toggle('on', j === i));
     segs.forEach((el, j) => el.classList.toggle('on', j <= i));
     bignum.textContent = pad(i + 1);
-    capname.textContent = HL[i].nome;
-    capt.textContent = t('pl.' + HL[i].plataforma);
+    capname.textContent = WK[i].nome;
+    capt.textContent = t('pl.' + WK[i].plataforma);
   }
   function deckState(sec) {
     const cards = $$('.dcard', sec), stepn = $('.step-n', sec), stepw = $('.step-w', sec), dnum = $('.dnum', sec);
@@ -1607,27 +1641,27 @@ html.pinned #breakdown{margin-top:-100vh}
 
     makeMf();
     workTriggers();
-    // CH 04: phones travel sideways, a warm light rises
+    // CH 05: phones travel sideways, a warm light rises
     if (desk) deckFilm($('#mobile'), MB);
     reveal('.scat');
-    // CH 06: deck travels sideways, warm light cools down
+    // CH 07: deck travels sideways, warm light cools down
     if (desk) deckFilm($('#ai'), AI);
 
     if (desk) {
-      // CH 07: the counter climbs month by month to the real total
+      // CH 08: the counter climbs month by month to the real total
       drawCommits(0);
       gsap.timeline({ scrollTrigger: { trigger: '#commits', start: 'top top', end: '+=200%', pin: true, scrub: .6,
           onUpdate: s => drawCommits(Math.min(1, s.progress / .8)) } })
         .to('#commits .glow', { opacity: 1, ease: 'none', duration: .8 })
         .to({}, { duration: .2 });
-      // CH 08: lines added rise, lines removed fall, then the breakdown sheet slides over
+      // CH 09: lines added rise, lines removed fall, then the breakdown sheet slides over
       drawLines(0);
       gsap.timeline({ scrollTrigger: { trigger: '#code', start: 'top top', end: '+=260%', pin: true, scrub: .6,
           onUpdate: s => drawLines(Math.min(1, s.progress / .6)) } })
         .to('#code .glow', { opacity: 1, ease: 'none', duration: .6 })
         .from('#tiles .tile', { autoAlpha: 0, y: 20, stagger: .05, duration: .2 }, .05)
         .to({}, { duration: .4 }); // hold while the breakdown sheet slides over
-      // CH 09: the commit breakdown holds still and the blue contact sheet slides up over it
+      // CH 10: the commit breakdown holds still and the blue contact sheet slides up over it
       gsap.timeline({ scrollTrigger: { trigger: '#breakdown', start: 'bottom bottom', end: '+=100%', pin: true, pinSpacing: false, scrub: true } })
         .to('#breakdown .wrap', { scale: .94, autoAlpha: .35, ease: 'none' });
     }

@@ -73,13 +73,7 @@
         }
       ],
       "url_principal": "https://portal.flexaseal.com.br",
-      "repos": [
-        {
-          "nome": "flexasealBR/flexaseal",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2024-12-02",
@@ -154,13 +148,7 @@
         }
       ],
       "url_principal": "https://r4mi.com.br",
-      "repos": [
-        {
-          "nome": "flexasealBR/r4mi",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2025-04-22",
@@ -174,10 +162,7 @@
       "thumb": null,
       "thumb_mobile": null,
       "thumbs_extra": [],
-      "thumb_hint": "Painel industrial: engrenagem estilizada, indicadores de manutenção e linha de produção em ícones",
-      "notas": [
-        "nasceu como cópia do Portal Flexaseal; histórico comum contado só no Portal Flexaseal"
-      ]
+      "thumb_hint": "Painel industrial: engrenagem estilizada, indicadores de manutenção e linha de produção em ícones"
     },
     {
       "id": "api-flexaseal",
@@ -206,13 +191,7 @@
       "confidencial": true,
       "urls": [],
       "url_principal": null,
-      "repos": [
-        {
-          "nome": "flexasealBR/api-flexaseal",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-01-07",
@@ -257,28 +236,7 @@
       "confidencial": true,
       "urls": [],
       "url_principal": null,
-      "repos": [
-        {
-          "nome": "flexasealBR/app-flexaseal",
-          "publico": false,
-          "url": null
-        },
-        {
-          "nome": "r4mi-dev/r4mi-app",
-          "publico": false,
-          "url": null
-        },
-        {
-          "nome": "r4mi-dev/api",
-          "publico": false,
-          "url": null
-        },
-        {
-          "nome": "r4mi-dev/portal-web",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2025-11-25",
@@ -292,10 +250,7 @@
       "thumb": null,
       "thumb_mobile": null,
       "thumbs_extra": [],
-      "thumb_hint": "Celular com checklist de inspeção e ícone de selo mecânico, ilustração plana",
-      "notas": [
-        "r4mi-dev/api e r4mi-dev/portal-web são esqueletos iniciais (2024) sem commits do Michel; r4mi-dev/r4mi-app tem a mesma raiz de app-flexaseal"
-      ]
+      "thumb_hint": "Celular com checklist de inspeção e ícone de selo mecânico, ilustração plana"
     },
     {
       "id": "flexaseal-app",
@@ -325,18 +280,7 @@
       "confidencial": true,
       "urls": [],
       "url_principal": null,
-      "repos": [
-        {
-          "nome": "MichelModesto/flexasealapp",
-          "publico": false,
-          "url": null
-        },
-        {
-          "nome": "flexasealBR/flexasealapp",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-06-18",
@@ -384,23 +328,7 @@
       "confidencial": true,
       "urls": [],
       "url_principal": null,
-      "repos": [
-        {
-          "nome": "flexasealBR/rh_flexaseal-web",
-          "publico": false,
-          "url": null
-        },
-        {
-          "nome": "flexasealBR/rh_flexaseal-mobile",
-          "publico": false,
-          "url": null
-        },
-        {
-          "nome": "flexasealBR/rh_flexaseal-api",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": null,
@@ -414,10 +342,7 @@
       "thumb": null,
       "thumb_mobile": null,
       "thumbs_extra": [],
-      "thumb_hint": "Crachá estilizado e lista de pessoas em silhueta, tons neutros",
-      "notas": [
-        "sem commits das identidades do Michel neste(s) repositório(s)"
-      ]
+      "thumb_hint": "Crachá estilizado e lista de pessoas em silhueta, tons neutros"
     },
     {
       "id": "site-flexaseal",
@@ -446,13 +371,7 @@
       "confidencial": false,
       "urls": [],
       "url_principal": null,
-      "repos": [
-        {
-          "nome": "MichelModesto/site-flexaseal",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-03-13",
@@ -647,13 +566,7 @@
       "confidencial": false,
       "urls": [],
       "url_principal": null,
-      "repos": [
-        {
-          "nome": "MichelModesto/aulasdeingles",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-11-09",
@@ -689,13 +602,7 @@
       "confidencial": false,
       "urls": [],
       "url_principal": null,
-      "repos": [
-        {
-          "nome": "MichelModesto/bolaomegaflex",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-12-13",
@@ -736,13 +643,7 @@
         }
       ],
       "url_principal": "http://127.0.0.1:4777",
-      "repos": [
-        {
-          "nome": "local: Dev/michel-code-house",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": null,
@@ -756,10 +657,7 @@
       "thumb": "thumbs/michel-code-house.jpg",
       "thumb_mobile": null,
       "thumbs_extra": [],
-      "thumb_hint": null,
-      "notas": [
-        "repositório local ainda sem nenhum commit; código atual (sem node_modules): 4806 linhas"
-      ]
+      "thumb_hint": null
     },
     {
       "id": "planejador-viagens",
@@ -811,13 +709,7 @@
         }
       ],
       "url_principal": "https://www.planejaviagem.com.br",
-      "repos": [
-        {
-          "nome": "MichelModesto/planejador-viagens",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-10-13",
@@ -883,13 +775,7 @@
         }
       ],
       "url_principal": "https://gameslunch.vercel.app",
-      "repos": [
-        {
-          "nome": "MichelModesto/gameslunchMM",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-10-16",
@@ -997,13 +883,7 @@
         }
       ],
       "url_principal": "https://garimpo-promos-chi.vercel.app",
-      "repos": [
-        {
-          "nome": "MichelModesto/afiliados",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-05-14",
@@ -1060,13 +940,7 @@
         }
       ],
       "url_principal": "https://miniparke.vercel.app",
-      "repos": [
-        {
-          "nome": "MichelModesto/miniparke",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-07-24",
@@ -1080,10 +954,7 @@
       "thumb": "thumbs/miniparke.jpg",
       "thumb_mobile": "thumbs/miniparke-mobile.jpg",
       "thumbs_extra": [],
-      "thumb_hint": null,
-      "notas": [
-        "homepage do GitHub (miniparke-neon.vercel.app) responde 404; usado miniparke.vercel.app"
-      ]
+      "thumb_hint": null
     },
     {
       "id": "projetoh",
@@ -1129,13 +1000,7 @@
         }
       ],
       "url_principal": "https://projeto-h-web.vercel.app",
-      "repos": [
-        {
-          "nome": "MichelModesto/projetoH",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-07-13",
@@ -1174,13 +1039,7 @@
       "confidencial": false,
       "urls": [],
       "url_principal": null,
-      "repos": [
-        {
-          "nome": "MichelModesto/nickyfotografa",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-09-18",
@@ -1224,13 +1083,7 @@
         }
       ],
       "url_principal": "https://splend-closet.vercel.app",
-      "repos": [
-        {
-          "nome": "MichelModesto/splend-closet",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-08-18",
@@ -1324,13 +1177,7 @@
       "confidencial": false,
       "urls": [],
       "url_principal": null,
-      "repos": [
-        {
-          "nome": "MichelModesto/Pathfinders",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-08-18",
@@ -1462,13 +1309,7 @@
       "confidencial": false,
       "urls": [],
       "url_principal": null,
-      "repos": [
-        {
-          "nome": "MichelModesto/analista-financeiro-cambio",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-07-02",
@@ -1513,10 +1354,10 @@
       "git": {
         "primeiro_commit": "2026-07-29",
         "ultimo_commit": "2026-12-28",
-        "commits": 140,
-        "linhas_adicionadas": 90191,
-        "linhas_removidas": 3887,
-        "arquivos_tocados": 1168
+        "commits": 141,
+        "linhas_adicionadas": 90241,
+        "linhas_removidas": 3889,
+        "arquivos_tocados": 1169
       },
       "destaque": "showcase",
       "thumb": null,
@@ -1541,13 +1382,7 @@
       "confidencial": false,
       "urls": [],
       "url_principal": null,
-      "repos": [
-        {
-          "nome": "MichelModesto/instagramDaniela",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-08-18",
@@ -1582,13 +1417,7 @@
       "confidencial": true,
       "urls": [],
       "url_principal": null,
-      "repos": [
-        {
-          "nome": "MichelModesto/financeiro",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-09-16",
@@ -1698,9 +1527,9 @@
       "id": "pixel-architects",
       "nome": "Michel Dev (landing de serviços)",
       "resumo": {
-        "pt": "Landing page de serviços de criação de sites, gerada no Lovable.",
-        "en": "Landing page for website-building services, generated with Lovable.",
-        "es": "Landing page de servicios de creación de sitios, generada con Lovable."
+        "pt": "Landing page de serviços de criação de sites.",
+        "en": "Landing page for website-building services.",
+        "es": "Landing page de servicios de creación de sitios."
       },
       "plataforma": "web",
       "stack": [
@@ -1709,7 +1538,6 @@
         "ESLint",
         "HTML",
         "JavaScript",
-        "Lovable",
         "Lucide",
         "Radix UI",
         "React",
@@ -1726,13 +1554,7 @@
       "confidencial": false,
       "urls": [],
       "url_principal": null,
-      "repos": [
-        {
-          "nome": "MichelModesto/pixel-architects",
-          "publico": false,
-          "url": null
-        }
-      ],
+      "repos": [],
       "repo_publico": false,
       "git": {
         "primeiro_commit": null,
@@ -1746,10 +1568,7 @@
       "thumb": null,
       "thumb_mobile": null,
       "thumbs_extra": [],
-      "thumb_hint": "Mockup de navegador com blocos de landing page",
-      "notas": [
-        "sem commits das identidades do Michel neste(s) repositório(s)"
-      ]
+      "thumb_hint": "Mockup de navegador com blocos de landing page"
     },
     {
       "id": "devlinks",

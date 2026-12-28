@@ -11,17 +11,17 @@
     "exclui dados gerados por script (pastas data/ ou dados/ com .json, games/geo/locais.json) e telas de referência de handoff"
   ],
   "total_bruto": {
-    "commits": 2171,
-    "linhas_adicionadas": 1926613,
-    "linhas_removidas": 7760243,
-    "arquivos_tocados": 54578,
+    "commits": 2172,
+    "linhas_adicionadas": 1926663,
+    "linhas_removidas": 7760245,
+    "arquivos_tocados": 54579,
     "dias_ativos": 406
   },
   "total_limpo": {
-    "commits": 1995,
-    "linhas_adicionadas": 865125,
-    "linhas_removidas": 164396,
-    "arquivos_tocados": 4394,
+    "commits": 1996,
+    "linhas_adicionadas": 865175,
+    "linhas_removidas": 164398,
+    "arquivos_tocados": 4395,
     "dias_ativos": 400
   },
   "usar": "total_limpo",
@@ -184,9 +184,9 @@
     },
     {
       "mes": "2026-12",
-      "commits": 275,
-      "linhas_adicionadas": 88163,
-      "linhas_removidas": 19887
+      "commits": 276,
+      "linhas_adicionadas": 88213,
+      "linhas_removidas": 19889
     }
   ],
   "antes_de_2024_10": {
@@ -215,9 +215,9 @@
     },
     {
       "ano": "2026",
-      "commits": 1476,
-      "linhas_adicionadas": 729900,
-      "linhas_removidas": 137462
+      "commits": 1477,
+      "linhas_adicionadas": 729950,
+      "linhas_removidas": 137464
     }
   ],
   "por_projeto": [
@@ -243,10 +243,10 @@
       "id": "biblioteca-agentes",
       "nome": "Biblioteca de agentes e skills",
       "tipo": "pessoal",
-      "commits": 140,
-      "linhas_adicionadas": 90191,
-      "linhas_removidas": 3887,
-      "arquivos_tocados": 1168
+      "commits": 141,
+      "linhas_adicionadas": 90241,
+      "linhas_removidas": 3889,
+      "arquivos_tocados": 1169
     },
     {
       "id": "miniparke",
@@ -591,8 +591,8 @@
     },
     "pessoal": {
       "projetos": 20,
-      "commits": 560,
-      "linhas_adicionadas": 208597
+      "commits": 561,
+      "linhas_adicionadas": 208647
     }
   },
   "maior_commit": {
@@ -600,8 +600,7 @@
     "data": "2026-11-27",
     "linhas_adicionadas": 23502,
     "linhas_removidas": 0,
-    "arquivos": 108,
-    "mensagem": "Arquiva as 9 skills higgsfield-* globais (2.9, 2.10)"
+    "arquivos": 108
   },
   "linguagens_por_linhas_adicionadas": [
     {
@@ -616,7 +615,7 @@
     },
     {
       "linguagem": "Markdown",
-      "linhas": 82958,
+      "linhas": 83008,
       "pct": 9.6
     },
     {
