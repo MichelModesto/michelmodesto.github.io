@@ -11,17 +11,17 @@
     "exclui dados gerados por script (pastas data/ ou dados/ com .json, games/geo/locais.json) e telas de referência de handoff"
   ],
   "total_bruto": {
-    "commits": 2170,
-    "linhas_adicionadas": 1926485,
-    "linhas_removidas": 7760240,
-    "arquivos_tocados": 54575,
+    "commits": 2171,
+    "linhas_adicionadas": 1926613,
+    "linhas_removidas": 7760243,
+    "arquivos_tocados": 54578,
     "dias_ativos": 406
   },
   "total_limpo": {
-    "commits": 1994,
-    "linhas_adicionadas": 864997,
-    "linhas_removidas": 164393,
-    "arquivos_tocados": 4391,
+    "commits": 1995,
+    "linhas_adicionadas": 865125,
+    "linhas_removidas": 164396,
+    "arquivos_tocados": 4394,
     "dias_ativos": 400
   },
   "usar": "total_limpo",
@@ -184,9 +184,9 @@
     },
     {
       "mes": "2026-12",
-      "commits": 274,
-      "linhas_adicionadas": 88035,
-      "linhas_removidas": 19884
+      "commits": 275,
+      "linhas_adicionadas": 88163,
+      "linhas_removidas": 19887
     }
   ],
   "antes_de_2024_10": {
@@ -215,9 +215,9 @@
     },
     {
       "ano": "2026",
-      "commits": 1475,
-      "linhas_adicionadas": 729772,
-      "linhas_removidas": 137459
+      "commits": 1476,
+      "linhas_adicionadas": 729900,
+      "linhas_removidas": 137462
     }
   ],
   "por_projeto": [
@@ -243,10 +243,10 @@
       "id": "biblioteca-agentes",
       "nome": "Biblioteca de agentes e skills",
       "tipo": "pessoal",
-      "commits": 139,
-      "linhas_adicionadas": 90063,
-      "linhas_removidas": 3884,
-      "arquivos_tocados": 1165
+      "commits": 140,
+      "linhas_adicionadas": 90191,
+      "linhas_removidas": 3887,
+      "arquivos_tocados": 1168
     },
     {
       "id": "miniparke",
@@ -591,8 +591,8 @@
     },
     "pessoal": {
       "projetos": 20,
-      "commits": 559,
-      "linhas_adicionadas": 208469
+      "commits": 560,
+      "linhas_adicionadas": 208597
     }
   },
   "maior_commit": {
@@ -616,7 +616,7 @@
     },
     {
       "linguagem": "Markdown",
-      "linhas": 82842,
+      "linhas": 82958,
       "pct": 9.6
     },
     {
@@ -656,7 +656,7 @@
     },
     {
       "linguagem": "Outros",
-      "linhas": 2791,
+      "linhas": 2792,
       "pct": 0.3
     },
     {
@@ -686,7 +686,7 @@
     },
     {
       "linguagem": "Texto",
-      "linhas": 670,
+      "linhas": 681,
       "pct": 0.1
     },
     {

@@ -6,9 +6,9 @@
       "id": "flexaseal-portal",
       "nome": "Portal Flexaseal",
       "resumo": {
-        "pt": "Portal web interno (ERP) da Flexaseal Brasil, usado no dia a dia da empresa para gestão comercial, produção e indicadores. Inclui um assistente de IA que responde a partir dos documentos internos (RAG).",
-        "en": "Internal web portal (ERP) for Flexaseal Brasil, used daily across sales, production and reporting. Includes an AI assistant that answers from internal documents (RAG).",
-        "es": "Portal web interno (ERP) de Flexaseal Brasil, usado a diario para gestión comercial, producción e indicadores. Incluye un asistente de IA que responde a partir de los documentos internos (RAG)."
+        "pt": "Portal web interno (ERP) da Flexaseal Brasil, usado no dia a dia da empresa para gestão comercial, produção e indicadores. Um dos recursos é uma assistente de IA, com LLM configurado para a Flexaseal, que responde a partir dos documentos internos (RAG).",
+        "en": "Internal web portal (ERP) for Flexaseal Brasil, used daily across sales, production and reporting. One of its features is an AI assistant, with an LLM configured for Flexaseal, that answers from internal documents (RAG).",
+        "es": "Portal web interno (ERP) de Flexaseal Brasil, usado a diario para gestión comercial, producción e indicadores. Una de sus funciones es un asistente de IA, con un LLM configurado para Flexaseal, que responde a partir de los documentos internos (RAG)."
       },
       "plataforma": "web",
       "stack": [
@@ -90,10 +90,10 @@
         "arquivos_tocados": 893
       },
       "destaque": "highlight",
-      "thumb": null,
+      "thumb": "thumbs/flexaseal-portal.jpg",
       "thumb_mobile": null,
       "thumbs_extra": [],
-      "thumb_hint": "ERP corporativo: grade de módulos, tabelas e gráficos abstratos em tons de azul industrial, sem dados reais"
+      "thumb_hint": null
     },
     {
       "id": "r4mi-portal",
@@ -1513,10 +1513,10 @@
       "git": {
         "primeiro_commit": "2026-07-29",
         "ultimo_commit": "2026-12-28",
-        "commits": 139,
-        "linhas_adicionadas": 90063,
-        "linhas_removidas": 3884,
-        "arquivos_tocados": 1165
+        "commits": 140,
+        "linhas_adicionadas": 90191,
+        "linhas_removidas": 3887,
+        "arquivos_tocados": 1168
       },
       "destaque": "showcase",
       "thumb": null,
