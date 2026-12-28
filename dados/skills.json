@@ -69,7 +69,7 @@
       },
       {
         "nome": "HTML",
-        "projetos": 16,
+        "projetos": 17,
         "ids": [
           "flexaseal-portal",
           "app-r4mi",
@@ -78,6 +78,7 @@
           "planejador-elencos",
           "homework-michel",
           "bolao-mega-virada",
+          "planejador-viagens",
           "geoalmoco",
           "tarso",
           "cotacoesmoedas",

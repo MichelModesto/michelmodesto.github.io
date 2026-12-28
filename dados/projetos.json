@@ -735,6 +735,7 @@
         "FlashList",
         "GitHub Actions",
         "Google Maps",
+        "HTML",
         "JavaScript",
         "Lucide",
         "MapLibre GL",
@@ -776,11 +777,11 @@
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-10-13",
-        "ultimo_commit": "2026-11-17",
-        "commits": 64,
-        "linhas_adicionadas": 19712,
-        "linhas_removidas": 2815,
-        "arquivos_tocados": 177
+        "ultimo_commit": "2026-12-27",
+        "commits": 68,
+        "linhas_adicionadas": 20333,
+        "linhas_removidas": 3206,
+        "arquivos_tocados": 186
       },
       "destaque": "highlight",
       "thumb": "thumbs/planejador-viagens.jpg",
@@ -962,11 +963,11 @@
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-05-14",
-        "ultimo_commit": "2026-12-23",
-        "commits": 167,
-        "linhas_adicionadas": 21377,
-        "linhas_removidas": 6851,
-        "arquivos_tocados": 120
+        "ultimo_commit": "2026-12-27",
+        "commits": 186,
+        "linhas_adicionadas": 22553,
+        "linhas_removidas": 7263,
+        "arquivos_tocados": 123
       },
       "destaque": "highlight",
       "thumb": null,

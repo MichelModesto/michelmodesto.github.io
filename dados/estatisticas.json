@@ -11,18 +11,18 @@
     "exclui dados gerados por script (pastas data/ ou dados/ com .json, games/geo/locais.json) e telas de referência de handoff"
   ],
   "total_bruto": {
-    "commits": 2104,
-    "linhas_adicionadas": 1919551,
-    "linhas_removidas": 7757869,
-    "arquivos_tocados": 54540,
-    "dias_ativos": 404
+    "commits": 2131,
+    "linhas_adicionadas": 1921350,
+    "linhas_removidas": 7758674,
+    "arquivos_tocados": 54562,
+    "dias_ativos": 405
   },
   "total_limpo": {
-    "commits": 1936,
-    "linhas_adicionadas": 859298,
-    "linhas_removidas": 162026,
-    "arquivos_tocados": 4367,
-    "dias_ativos": 398
+    "commits": 1959,
+    "linhas_adicionadas": 861095,
+    "linhas_removidas": 162829,
+    "arquivos_tocados": 4379,
+    "dias_ativos": 399
   },
   "usar": "total_limpo",
   "por_mes": [
@@ -184,9 +184,9 @@
     },
     {
       "mes": "2026-12",
-      "commits": 216,
-      "linhas_adicionadas": 82336,
-      "linhas_removidas": 17517
+      "commits": 239,
+      "linhas_adicionadas": 84133,
+      "linhas_removidas": 18320
     }
   ],
   "antes_de_2024_10": {
@@ -215,9 +215,9 @@
     },
     {
       "ano": "2026",
-      "commits": 1417,
-      "linhas_adicionadas": 724073,
-      "linhas_removidas": 135092
+      "commits": 1440,
+      "linhas_adicionadas": 725870,
+      "linhas_removidas": 135895
     }
   ],
   "por_projeto": [
@@ -234,10 +234,10 @@
       "id": "afiliados-auto",
       "nome": "Afiliados Auto",
       "tipo": "pessoal",
-      "commits": 167,
-      "linhas_adicionadas": 21377,
-      "linhas_removidas": 6851,
-      "arquivos_tocados": 120
+      "commits": 186,
+      "linhas_adicionadas": 22553,
+      "linhas_removidas": 7263,
+      "arquivos_tocados": 123
     },
     {
       "id": "biblioteca-agentes",
@@ -279,10 +279,10 @@
       "id": "planejador-viagens",
       "nome": "Planejador de Viagens",
       "tipo": "pessoal",
-      "commits": 64,
-      "linhas_adicionadas": 19712,
-      "linhas_removidas": 2815,
-      "arquivos_tocados": 177
+      "commits": 68,
+      "linhas_adicionadas": 20333,
+      "linhas_removidas": 3206,
+      "arquivos_tocados": 186
     },
     {
       "id": "api-flexaseal",
@@ -582,8 +582,8 @@
     },
     "pessoal": {
       "projetos": 19,
-      "commits": 503,
-      "linhas_adicionadas": 204158
+      "commits": 526,
+      "linhas_adicionadas": 205955
     }
   },
   "maior_commit": {
@@ -597,17 +597,17 @@
   "linguagens_por_linhas_adicionadas": [
     {
       "linguagem": "JavaScript",
-      "linhas": 425896,
-      "pct": 49.6
+      "linhas": 425906,
+      "pct": 49.5
     },
     {
       "linguagem": "TypeScript (TSX)",
-      "linhas": 94992,
+      "linhas": 95186,
       "pct": 11.1
     },
     {
       "linguagem": "Markdown",
-      "linhas": 82560,
+      "linhas": 82568,
       "pct": 9.6
     },
     {
@@ -617,8 +617,8 @@
     },
     {
       "linguagem": "TypeScript",
-      "linhas": 49453,
-      "pct": 5.8
+      "linhas": 50773,
+      "pct": 5.9
     },
     {
       "linguagem": "CSS",
@@ -627,7 +627,7 @@
     },
     {
       "linguagem": "JSON",
-      "linhas": 31787,
+      "linhas": 31788,
       "pct": 3.7
     },
     {
@@ -637,7 +637,7 @@
     },
     {
       "linguagem": "HTML",
-      "linhas": 14474,
+      "linhas": 14730,
       "pct": 1.7
     },
     {
@@ -647,7 +647,7 @@
     },
     {
       "linguagem": "Outros",
-      "linhas": 2771,
+      "linhas": 2779,
       "pct": 0.3
     },
     {
