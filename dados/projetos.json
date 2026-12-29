@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-28",
+  "gerado_em": "2026-12-29",
   "total": 39,
   "projetos": [
     {
@@ -1313,11 +1313,11 @@
       "repo_publico": false,
       "git": {
         "primeiro_commit": "2026-07-02",
-        "ultimo_commit": "2026-07-30",
-        "commits": 10,
-        "linhas_adicionadas": 7567,
-        "linhas_removidas": 175,
-        "arquivos_tocados": 38
+        "ultimo_commit": "2026-12-28",
+        "commits": 11,
+        "linhas_adicionadas": 9927,
+        "linhas_removidas": 292,
+        "arquivos_tocados": 45
       },
       "destaque": "showcase",
       "thumb": null,
@@ -1354,10 +1354,10 @@
       "git": {
         "primeiro_commit": "2026-07-29",
         "ultimo_commit": "2026-12-28",
-        "commits": 141,
-        "linhas_adicionadas": 90241,
-        "linhas_removidas": 3889,
-        "arquivos_tocados": 1169
+        "commits": 142,
+        "linhas_adicionadas": 90884,
+        "linhas_removidas": 3905,
+        "arquivos_tocados": 1209
       },
       "destaque": "showcase",
       "thumb": null,
@@ -1474,9 +1474,9 @@
       "git": {
         "primeiro_commit": "2024-10-25",
         "ultimo_commit": "2026-12-28",
-        "commits": 22,
-        "linhas_adicionadas": 2562,
-        "linhas_removidas": 379,
+        "commits": 24,
+        "linhas_adicionadas": 2568,
+        "linhas_removidas": 382,
         "arquivos_tocados": 26
       },
       "destaque": "archive",

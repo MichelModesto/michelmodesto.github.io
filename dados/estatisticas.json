@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-28",
+  "gerado_em": "2026-12-29",
   "fonte": "git log --all --no-merges --numstat em repositórios locais (Dev/*) e clones dos repositórios do GitHub (MichelModesto, flexasealBR, r4mi-dev); commits deduplicados por SHA",
   "identidades": "8 e-mails/nomes do Michel (pessoal, Flexaseal, máquinas locais, noreply do GitHub, conta michelthedev)",
   "regras_limpeza": [
@@ -11,17 +11,17 @@
     "exclui dados gerados por script (pastas data/ ou dados/ com .json, games/geo/locais.json) e telas de referência de handoff"
   ],
   "total_bruto": {
-    "commits": 2173,
-    "linhas_adicionadas": 1926665,
-    "linhas_removidas": 7760419,
-    "arquivos_tocados": 54579,
+    "commits": 2177,
+    "linhas_adicionadas": 1929674,
+    "linhas_removidas": 7760555,
+    "arquivos_tocados": 54626,
     "dias_ativos": 406
   },
   "total_limpo": {
-    "commits": 1997,
-    "linhas_adicionadas": 865177,
-    "linhas_removidas": 164572,
-    "arquivos_tocados": 4395,
+    "commits": 2001,
+    "linhas_adicionadas": 868186,
+    "linhas_removidas": 164708,
+    "arquivos_tocados": 4442,
     "dias_ativos": 400
   },
   "usar": "total_limpo",
@@ -184,9 +184,9 @@
     },
     {
       "mes": "2026-12",
-      "commits": 277,
-      "linhas_adicionadas": 88215,
-      "linhas_removidas": 20063
+      "commits": 281,
+      "linhas_adicionadas": 91224,
+      "linhas_removidas": 20199
     }
   ],
   "antes_de_2024_10": {
@@ -215,9 +215,9 @@
     },
     {
       "ano": "2026",
-      "commits": 1478,
-      "linhas_adicionadas": 729952,
-      "linhas_removidas": 137638
+      "commits": 1482,
+      "linhas_adicionadas": 732961,
+      "linhas_removidas": 137774
     }
   ],
   "por_projeto": [
@@ -243,10 +243,10 @@
       "id": "biblioteca-agentes",
       "nome": "Biblioteca de agentes e skills",
       "tipo": "pessoal",
-      "commits": 141,
-      "linhas_adicionadas": 90241,
-      "linhas_removidas": 3889,
-      "arquivos_tocados": 1169
+      "commits": 142,
+      "linhas_adicionadas": 90884,
+      "linhas_removidas": 3905,
+      "arquivos_tocados": 1209
     },
     {
       "id": "miniparke",
@@ -342,19 +342,19 @@
       "id": "perfil-github",
       "nome": "Perfil GitHub + painel pessoal",
       "tipo": "pessoal",
-      "commits": 22,
-      "linhas_adicionadas": 2562,
-      "linhas_removidas": 379,
+      "commits": 24,
+      "linhas_adicionadas": 2568,
+      "linhas_removidas": 382,
       "arquivos_tocados": 26
     },
     {
       "id": "analista-cambio",
       "nome": "Analista de Câmbio",
       "tipo": "pessoal",
-      "commits": 10,
-      "linhas_adicionadas": 7567,
-      "linhas_removidas": 175,
-      "arquivos_tocados": 38
+      "commits": 11,
+      "linhas_adicionadas": 9927,
+      "linhas_removidas": 292,
+      "arquivos_tocados": 45
     },
     {
       "id": "devlinks",
@@ -591,8 +591,8 @@
     },
     "pessoal": {
       "projetos": 20,
-      "commits": 562,
-      "linhas_adicionadas": 208649
+      "commits": 566,
+      "linhas_adicionadas": 211658
     }
   },
   "maior_commit": {
@@ -606,7 +606,7 @@
     {
       "linguagem": "JavaScript",
       "linhas": 427640,
-      "pct": 49.4
+      "pct": 49.3
     },
     {
       "linguagem": "TypeScript (TSX)",
@@ -615,7 +615,7 @@
     },
     {
       "linguagem": "Markdown",
-      "linhas": 83008,
+      "linhas": 83657,
       "pct": 9.6
     },
     {
@@ -626,22 +626,22 @@
     {
       "linguagem": "TypeScript",
       "linhas": 52372,
-      "pct": 6.1
+      "pct": 6.0
     },
     {
       "linguagem": "CSS",
       "linhas": 41156,
-      "pct": 4.8
+      "pct": 4.7
     },
     {
       "linguagem": "JSON",
-      "linhas": 31863,
+      "linhas": 32124,
       "pct": 3.7
     },
     {
       "linguagem": "Python",
-      "linhas": 25210,
-      "pct": 2.9
+      "linhas": 27305,
+      "pct": 3.1
     },
     {
       "linguagem": "HTML",
@@ -655,7 +655,7 @@
     },
     {
       "linguagem": "Outros",
-      "linhas": 2794,
+      "linhas": 2798,
       "pct": 0.3
     },
     {
