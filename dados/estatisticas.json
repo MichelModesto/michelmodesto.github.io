@@ -11,18 +11,18 @@
     "exclui dados gerados por script (pastas data/ ou dados/ com .json, games/geo/locais.json) e telas de referência de handoff"
   ],
   "total_bruto": {
-    "commits": 2191,
-    "linhas_adicionadas": 1930973,
-    "linhas_removidas": 7760918,
-    "arquivos_tocados": 54655,
-    "dias_ativos": 407
+    "commits": 2229,
+    "linhas_adicionadas": 1932085,
+    "linhas_removidas": 7761421,
+    "arquivos_tocados": 54668,
+    "dias_ativos": 408
   },
   "total_limpo": {
-    "commits": 2009,
-    "linhas_adicionadas": 869482,
-    "linhas_removidas": 165068,
-    "arquivos_tocados": 4459,
-    "dias_ativos": 401
+    "commits": 2029,
+    "linhas_adicionadas": 870563,
+    "linhas_removidas": 165558,
+    "arquivos_tocados": 4470,
+    "dias_ativos": 402
   },
   "usar": "total_limpo",
   "por_mes": [
@@ -184,9 +184,9 @@
     },
     {
       "mes": "2026-12",
-      "commits": 289,
-      "linhas_adicionadas": 92520,
-      "linhas_removidas": 20559
+      "commits": 309,
+      "linhas_adicionadas": 93601,
+      "linhas_removidas": 21049
     }
   ],
   "antes_de_2024_10": {
@@ -215,9 +215,9 @@
     },
     {
       "ano": "2026",
-      "commits": 1490,
-      "linhas_adicionadas": 734257,
-      "linhas_removidas": 138134
+      "commits": 1510,
+      "linhas_adicionadas": 735338,
+      "linhas_removidas": 138624
     }
   ],
   "por_projeto": [
@@ -225,28 +225,28 @@
       "id": "flexaseal-portal",
       "nome": "Portal Flexaseal",
       "tipo": "empresa",
-      "commits": 1006,
-      "linhas_adicionadas": 484232,
-      "linhas_removidas": 109049,
-      "arquivos_tocados": 895
+      "commits": 1008,
+      "linhas_adicionadas": 484380,
+      "linhas_removidas": 109154,
+      "arquivos_tocados": 896
     },
     {
       "id": "afiliados-auto",
       "nome": "Afiliados Auto",
       "tipo": "pessoal",
-      "commits": 211,
-      "linhas_adicionadas": 24353,
-      "linhas_removidas": 8131,
+      "commits": 221,
+      "linhas_adicionadas": 24845,
+      "linhas_removidas": 8475,
       "arquivos_tocados": 127
     },
     {
       "id": "biblioteca-agentes",
       "nome": "Biblioteca de agentes e skills",
       "tipo": "pessoal",
-      "commits": 146,
-      "linhas_adicionadas": 91242,
-      "linhas_removidas": 3922,
-      "arquivos_tocados": 1224
+      "commits": 147,
+      "linhas_adicionadas": 91417,
+      "linhas_removidas": 3925,
+      "arquivos_tocados": 1234
     },
     {
       "id": "miniparke",
@@ -321,6 +321,15 @@
       "arquivos_tocados": 349
     },
     {
+      "id": "perfil-github",
+      "nome": "Perfil GitHub + painel pessoal",
+      "tipo": "pessoal",
+      "commits": 29,
+      "linhas_adicionadas": 2820,
+      "linhas_removidas": 419,
+      "arquivos_tocados": 26
+    },
+    {
       "id": "projetoh",
       "nome": "Projeto H",
       "tipo": "cliente",
@@ -337,15 +346,6 @@
       "linhas_adicionadas": 3872,
       "linhas_removidas": 779,
       "arquivos_tocados": 41
-    },
-    {
-      "id": "perfil-github",
-      "nome": "Perfil GitHub + painel pessoal",
-      "tipo": "pessoal",
-      "commits": 24,
-      "linhas_adicionadas": 2568,
-      "linhas_removidas": 382,
-      "arquivos_tocados": 26
     },
     {
       "id": "analista-cambio",
@@ -400,6 +400,15 @@
       "linhas_adicionadas": 14818,
       "linhas_removidas": 46,
       "arquivos_tocados": 148
+    },
+    {
+      "id": "financeiro",
+      "nome": "Planilha financeira",
+      "tipo": "pessoal",
+      "commits": 4,
+      "linhas_adicionadas": 1101,
+      "linhas_removidas": 8,
+      "arquivos_tocados": 4
     },
     {
       "id": "splend-closet",
@@ -463,15 +472,6 @@
       "linhas_adicionadas": 10538,
       "linhas_removidas": 134,
       "arquivos_tocados": 141
-    },
-    {
-      "id": "financeiro",
-      "nome": "Planilha financeira",
-      "tipo": "pessoal",
-      "commits": 2,
-      "linhas_adicionadas": 1087,
-      "linhas_removidas": 7,
-      "arquivos_tocados": 4
     },
     {
       "id": "sql-mcp-demo",
@@ -581,8 +581,8 @@
     },
     "empresa": {
       "projetos": 8,
-      "commits": 1269,
-      "linhas_adicionadas": 591435
+      "commits": 1271,
+      "linhas_adicionadas": 591583
     },
     "estudo": {
       "projetos": 7,
@@ -591,8 +591,8 @@
     },
     "pessoal": {
       "projetos": 20,
-      "commits": 572,
-      "linhas_adicionadas": 212044
+      "commits": 590,
+      "linhas_adicionadas": 212977
     }
   },
   "maior_commit": {
@@ -605,32 +605,32 @@
   "linguagens_por_linhas_adicionadas": [
     {
       "linguagem": "JavaScript",
-      "linhas": 428432,
+      "linhas": 428754,
       "pct": 49.3
     },
     {
       "linguagem": "TypeScript (TSX)",
-      "linhas": 95233,
+      "linhas": 95335,
       "pct": 11.0
     },
     {
       "linguagem": "Markdown",
-      "linhas": 83920,
+      "linhas": 84095,
       "pct": 9.7
     },
     {
       "linguagem": "EJS",
-      "linhas": 78950,
+      "linhas": 78952,
       "pct": 9.1
     },
     {
       "linguagem": "TypeScript",
-      "linhas": 52398,
-      "pct": 6.0
+      "linhas": 52788,
+      "pct": 6.1
     },
     {
       "linguagem": "CSS",
-      "linhas": 41156,
+      "linhas": 41224,
       "pct": 4.7
     },
     {
@@ -640,12 +640,12 @@
     },
     {
       "linguagem": "Python",
-      "linhas": 27365,
+      "linhas": 27379,
       "pct": 3.1
     },
     {
       "linguagem": "HTML",
-      "linhas": 14733,
+      "linhas": 14739,
       "pct": 1.7
     },
     {
@@ -655,7 +655,7 @@
     },
     {
       "linguagem": "Outros",
-      "linhas": 2798,
+      "linhas": 2800,
       "pct": 0.3
     },
     {
