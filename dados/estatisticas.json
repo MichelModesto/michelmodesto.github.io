@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-30",
+  "gerado_em": "2026-12-31",
   "fonte": "git log --all --no-merges --numstat em repositórios locais (Dev/*) e clones dos repositórios do GitHub (MichelModesto, flexasealBR, r4mi-dev); commits deduplicados por SHA",
   "identidades": "8 e-mails/nomes do Michel (pessoal, Flexaseal, máquinas locais, noreply do GitHub, conta michelthedev)",
   "regras_limpeza": [
@@ -11,18 +11,18 @@
     "exclui dados gerados por script (pastas data/ ou dados/ com .json, games/geo/locais.json) e telas de referência de handoff"
   ],
   "total_bruto": {
-    "commits": 2229,
-    "linhas_adicionadas": 1932085,
-    "linhas_removidas": 7761421,
-    "arquivos_tocados": 54668,
-    "dias_ativos": 408
+    "commits": 2230,
+    "linhas_adicionadas": 1932165,
+    "linhas_removidas": 7761422,
+    "arquivos_tocados": 54673,
+    "dias_ativos": 409
   },
   "total_limpo": {
-    "commits": 2029,
-    "linhas_adicionadas": 870563,
-    "linhas_removidas": 165558,
-    "arquivos_tocados": 4470,
-    "dias_ativos": 402
+    "commits": 2030,
+    "linhas_adicionadas": 870643,
+    "linhas_removidas": 165559,
+    "arquivos_tocados": 4475,
+    "dias_ativos": 403
   },
   "usar": "total_limpo",
   "por_mes": [
@@ -184,9 +184,9 @@
     },
     {
       "mes": "2026-12",
-      "commits": 309,
-      "linhas_adicionadas": 93601,
-      "linhas_removidas": 21049
+      "commits": 310,
+      "linhas_adicionadas": 93681,
+      "linhas_removidas": 21050
     }
   ],
   "antes_de_2024_10": {
@@ -215,9 +215,9 @@
     },
     {
       "ano": "2026",
-      "commits": 1510,
-      "linhas_adicionadas": 735338,
-      "linhas_removidas": 138624
+      "commits": 1511,
+      "linhas_adicionadas": 735418,
+      "linhas_removidas": 138625
     }
   ],
   "por_projeto": [
@@ -243,10 +243,10 @@
       "id": "biblioteca-agentes",
       "nome": "Biblioteca de agentes e skills",
       "tipo": "pessoal",
-      "commits": 147,
-      "linhas_adicionadas": 91417,
-      "linhas_removidas": 3925,
-      "arquivos_tocados": 1234
+      "commits": 148,
+      "linhas_adicionadas": 91497,
+      "linhas_removidas": 3926,
+      "arquivos_tocados": 1239
     },
     {
       "id": "miniparke",
@@ -591,8 +591,8 @@
     },
     "pessoal": {
       "projetos": 20,
-      "commits": 590,
-      "linhas_adicionadas": 212977
+      "commits": 591,
+      "linhas_adicionadas": 213057
     }
   },
   "maior_commit": {
@@ -606,16 +606,16 @@
     {
       "linguagem": "JavaScript",
       "linhas": 428754,
-      "pct": 49.3
+      "pct": 49.2
     },
     {
       "linguagem": "TypeScript (TSX)",
       "linhas": 95335,
-      "pct": 11.0
+      "pct": 10.9
     },
     {
       "linguagem": "Markdown",
-      "linhas": 84095,
+      "linhas": 84175,
       "pct": 9.7
     },
     {
